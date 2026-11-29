@@ -1,14 +1,14 @@
 {
-  "start": "2026-11-15",
-  "end": "2026-11-28",
+  "start": "2026-11-16",
+  "end": "2026-11-29",
   "totals": {
-    "journal": 3,
-    "preprint": 5
+    "journal": 5,
+    "preprint": 4
   },
   "themes": [
     {
       "label": "影像与辅助诊断",
-      "journal": 2,
+      "journal": 3,
       "preprint": 1,
       "examples": [
         {
@@ -17,9 +17,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43039361/"
         },
         {
-          "title": "Opportunistic Risk Assessment of Major Osteoporotic Fractures from Routine Chest Radiographs Using Deep Learning.",
+          "title": "ECG foundation models for cardiovascular screening in a cohort of young competitive athletes.",
           "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43037483/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43067619/"
         },
         {
           "title": "Patient- and Family-Expressed Needs and Burdens in Kidney-Related Online Discussions in Taiwan: Large Language Model–Based Analysis Across Clinical Contexts",
@@ -31,7 +31,7 @@
     {
       "label": "临床工作流与决策支持",
       "journal": 0,
-      "preprint": 3,
+      "preprint": 2,
       "examples": [
         {
           "title": "Large Language Model Extraction and Inference of Physician Global Assessment from Clinical Notes in Juvenile Idiopathic Arthritis",
@@ -42,6 +42,18 @@
           "title": "An LLM-assisted Pipeline for Identifying ClinicalTrials.gov Registry Changes and Their Association with Primary Endpoint Positivity",
           "kind": "preprint",
           "url": "https://europepmc.org/article/PPR/PPR1373761"
+        }
+      ]
+    },
+    {
+      "label": "模型评测、安全与可靠性",
+      "journal": 1,
+      "preprint": 0,
+      "examples": [
+        {
+          "title": "Safety and accuracy diverge across deployment conditions in clinical large language models.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43104005/"
         }
       ]
     },
@@ -76,13 +88,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 93,
-      "retrieved": 48,
-      "sources_ok": 4,
+      "matched": 199,
+      "retrieved": 86,
+      "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 442,
+      "matched": 437,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
