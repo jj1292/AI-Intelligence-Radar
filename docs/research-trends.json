@@ -1,50 +1,11 @@
 {
-  "start": "2026-11-16",
-  "end": "2026-11-29",
+  "start": "2026-11-17",
+  "end": "2026-11-30",
   "totals": {
-    "journal": 5,
-    "preprint": 4
+    "journal": 2,
+    "preprint": 0
   },
   "themes": [
-    {
-      "label": "影像与辅助诊断",
-      "journal": 3,
-      "preprint": 1,
-      "examples": [
-        {
-          "title": "An open agentic AI co-scientist for clinical and biomedical discovery.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43039361/"
-        },
-        {
-          "title": "ECG foundation models for cardiovascular screening in a cohort of young competitive athletes.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43067619/"
-        },
-        {
-          "title": "Patient- and Family-Expressed Needs and Burdens in Kidney-Related Online Discussions in Taiwan: Large Language Model–Based Analysis Across Clinical Contexts",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1373710"
-        }
-      ]
-    },
-    {
-      "label": "临床工作流与决策支持",
-      "journal": 0,
-      "preprint": 2,
-      "examples": [
-        {
-          "title": "Large Language Model Extraction and Inference of Physician Global Assessment from Clinical Notes in Juvenile Idiopathic Arthritis",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1376773"
-        },
-        {
-          "title": "An LLM-assisted Pipeline for Identifying ClinicalTrials.gov Registry Changes and Their Association with Primary Endpoint Positivity",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1373761"
-        }
-      ]
-    },
     {
       "label": "模型评测、安全与可靠性",
       "journal": 1,
@@ -58,45 +19,32 @@
       ]
     },
     {
-      "label": "疾病风险与患者管理",
+      "label": "影像与辅助诊断",
       "journal": 1,
       "preprint": 0,
       "examples": [
         {
-          "title": "A Meta-Research Review of Statistical Practices for Image-Reliant AI Tools Predicting Lung Cancer Outcomes.",
+          "title": "ECG foundation models for cardiovascular screening in a cohort of young competitive athletes.",
           "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43037489/"
-        }
-      ]
-    },
-    {
-      "label": "药物研发与精准治疗",
-      "journal": 0,
-      "preprint": 1,
-      "examples": [
-        {
-          "title": "Prospective prediction of clinical trial outcomes from public evidence",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1373771"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43067619/"
         }
       ]
     }
   ],
   "available": [
-    "journal",
-    "preprint"
+    "journal"
   ],
   "coverage": {
     "journal": {
-      "matched": 199,
-      "retrieved": 86,
-      "sources_ok": 8,
+      "matched": 86,
+      "retrieved": 52,
+      "sources_ok": 6,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 437,
-      "retrieved": 60,
-      "sources_ok": 2,
+      "matched": 0,
+      "retrieved": 0,
+      "sources_ok": 0,
       "sources_total": 2
     }
   }
