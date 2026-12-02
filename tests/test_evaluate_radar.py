@@ -13,11 +13,16 @@ class EvaluateRadarTests(unittest.TestCase):
         cls.cases = load_cases(CASES_PATH)
         cls.summary = evaluate_cases(cls.cases)
 
-    def test_loads_three_product_cases(self):
-        self.assertEqual(len(self.cases), 3)
+    def test_loads_product_cases(self):
+        self.assertEqual(len(self.cases), 4)
         self.assertEqual(
             {case["id"] for case in self.cases},
-            {"normal_multi_source_trend", "edge_no_false_trend", "risk_stale_signal"},
+            {
+                "normal_multi_source_trend",
+                "edge_no_false_trend",
+                "risk_stale_signal",
+                "risk_future_timestamp",
+            },
         )
 
     def test_baseline_closes_freshness_gap(self):
