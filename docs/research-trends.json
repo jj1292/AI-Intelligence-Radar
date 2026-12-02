@@ -1,32 +1,56 @@
 {
-  "start": "2026-11-18",
-  "end": "2026-12-01",
+  "start": "2026-11-20",
+  "end": "2026-12-03",
   "totals": {
-    "journal": 2,
-    "preprint": 0
+    "journal": 1,
+    "preprint": 3
   },
   "themes": [
     {
-      "label": "模型评测、安全与可靠性",
-      "journal": 1,
-      "preprint": 0,
+      "label": "影像与辅助诊断",
+      "journal": 0,
+      "preprint": 1,
       "examples": [
         {
-          "title": "Safety and accuracy diverge across deployment conditions in clinical large language models.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43104005/"
+          "title": "Effects of large language model assistance on subspecialist accuracy and confidence in vestibular diagnosis",
+          "kind": "preprint",
+          "url": "https://europepmc.org/article/PPR/PPR1382942"
         }
       ]
     },
     {
-      "label": "影像与辅助诊断",
+      "label": "临床工作流与决策支持",
+      "journal": 0,
+      "preprint": 1,
+      "examples": [
+        {
+          "title": "Large Language Model Extraction and Inference of Physician Global Assessment from Clinical Notes in Juvenile Idiopathic Arthritis",
+          "kind": "preprint",
+          "url": "https://europepmc.org/article/PPR/PPR1376773"
+        }
+      ]
+    },
+    {
+      "label": "模型评测、安全与可靠性",
+      "journal": 0,
+      "preprint": 1,
+      "examples": [
+        {
+          "title": "Can a Large Language Model Replace Human Reviewers in Grading Online Patient Education? A Validation Study Using GI Procedure Webpages",
+          "kind": "preprint",
+          "url": "https://europepmc.org/article/PPR/PPR1382855"
+        }
+      ]
+    },
+    {
+      "label": "其他医疗 AI 应用",
       "journal": 1,
       "preprint": 0,
       "examples": [
         {
-          "title": "ECG foundation models for cardiovascular screening in a cohort of young competitive athletes.",
+          "title": "New technologies for One Health surveillance.",
           "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43067619/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43113748/"
         }
       ]
     }
@@ -37,15 +61,15 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 62,
-      "retrieved": 35,
+      "matched": 89,
+      "retrieved": 43,
       "sources_ok": 4,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 291,
-      "retrieved": 30,
-      "sources_ok": 1,
+      "matched": 362,
+      "retrieved": 60,
+      "sources_ok": 2,
       "sources_total": 2
     }
   }
