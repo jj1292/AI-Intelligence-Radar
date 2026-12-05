@@ -6,7 +6,67 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 06:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:52:03 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.21</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21</guid>
+      <pubDate>Sat, 05 Dec 2026 20:52:03 +0000</pubDate>
+      <description>Release 0.176.0-alpha.21</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.20</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20</guid>
+      <pubDate>Sat, 05 Dec 2026 17:39:46 +0000</pubDate>
+      <description>Release 0.176.0-alpha.20</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.19</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19</guid>
+      <pubDate>Sat, 05 Dec 2026 17:13:05 +0000</pubDate>
+      <description>Release 0.176.0-alpha.19</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.18</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18</guid>
+      <pubDate>Sat, 05 Dec 2026 14:34:07 +0000</pubDate>
+      <description>Release 0.176.0-alpha.18</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.17</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17</guid>
+      <pubDate>Sat, 05 Dec 2026 12:18:34 +0000</pubDate>
+      <description>Release 0.176.0-alpha.17</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
     <item>
       <title>OpenAI · 0.176.0-alpha.16</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16</link>
@@ -2341,66 +2401,6 @@
       <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xx1owx/moe_offload_on_a_3090_prefill_345_466_ts_by/</guid>
       <pubDate>Sun, 15 Nov 2026 17:43:31 +0000</pubDate>
       <description>https://i.redd.it/5dlnj6wict1i1.gif I made a tool that tunes copies that speeds up CPU offloading. 1 3090 + 7800X3D llama-bench -m Qwen3.6-35B-A3B-Q8_0.gguf -ngl 99 -fa 1 -ot exps=CPU -p 2048 -n 0 -r 3 cmt tune -- llama-bench -m Qwen3.6-35B-A3B-Q8_0.gguf -ngl 99 -fa 1 -ot exps=CPU -p 2048 -n 0 -r 3 before: prefill 345 t/s after: prefill 466 t/s blog: https://maknee.github.io/blog/2026/CudaMemcpy/</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · [Meta FAIR + NYU] Unbundling Multimodal Vision Encoding: training 200+ MLLMs to find encoder pretraining is optional but vision-only parameters are not [R]</title>
-      <link>https://www.reddit.com/r/MachineLearning/comments/1xx1k2o/meta_fair_nyu_unbundling_multimodal_vision/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1xx1k2o/meta_fair_nyu_unbundling_multimodal_vision/</guid>
-      <pubDate>Sun, 15 Nov 2026 17:38:16 +0000</pubDate>
-      <description>X threads (with videos!): https://x.com/choang333/status/2121335484236386574 https://x.com/_ellisbrown/status/2121335477244428419 Paper: https://www.alphaxiv.org/abs/2611.17334 Blog and FAQ: https://unbundling.github.io Labs disagree on vision encoders right now. Gemma 4 12B dropped the encoder, Kimi K3 trains its encoder from scratch, and Inkling 2 Small brought an encoder back. Published models</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Basalt 0.4.0: More models, still as fast - Qwen 27B up to 770 tok/s on a 5090</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xx1cu9/basalt_040_more_models_still_as_fast_qwen_27b_up/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xx1cu9/basalt_040_more_models_still_as_fast_qwen_27b_up/</guid>
-      <pubDate>Sun, 15 Nov 2026 17:30:31 +0000</pubDate>
-      <description>Hi everyone! I wanted to post a quick update on Basalt . Since last I posted, multi model and router support was implemented, starting with DeepSeek V4.1 Flash (IQ1_M 90 tok/s conv, 246 tok/s struct on a 5090 + 5060 Ti). Also new: video support, files in chats, and a bunch of fixes and improvements. Now 0.4.0 is out featuring Basalt's first dense model, Qwen 3.8 27B. It's fast and accurate, top-1</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Asked local models to generate the same website and compared the results</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xx1chl/asked_local_models_to_generate_the_same_website/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xx1chl/asked_local_models_to_generate_the_same_website/</guid>
-      <pubDate>Sun, 15 Nov 2026 17:30:11 +0000</pubDate>
-      <description>Hello. Almost everything is in the title, but here is more details: I'm benchmarking local model/harness combinations in various scenarios. For this one the question is, how good is a model/harness to generate a website? IMO Qwen FN with opencode is best, but you can look at all the results (and play with the websites here: https://airbench.ai/gallery/airbench-frontend-v1?run=37e47127-3a20-4318-a6</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Something wierd has happened..</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xx19nv/something_wierd_has_happened/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xx19nv/something_wierd_has_happened/</guid>
-      <pubDate>Sun, 15 Nov 2026 17:27:07 +0000</pubDate>
-      <description>On my father's phone a random photo has been generated without any family member using gpt during this time And none of my family members had 5 children or look like this and we don't make these kind of photos Please help us figure out what has happened,bring the attention of people to this matter for better surveillance upon the ai or hackers cause AI is becoming a danger rn submitted by /u/Bloxy</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · CPU-only boost for Q2_0 on AVX-VNNI · Pull Request #26348 · ggml-org/llama.cpp</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xx0fqn/cpuonly_boost_for_q2_0_on_avxvnni_pull_request/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xx0fqn/cpuonly_boost_for_q2_0_on_avxvnni_pull_request/</guid>
-      <pubDate>Sun, 15 Nov 2026 16:55:21 +0000</pubDate>
-      <description>Measurements: mean ± sample standard deviation in tok/s, 3 runs after normal warmup (16GB of RAM on the AMD EPYC 9645 using eight CPU cores) Model Test Upstream master VNNI + VBMI Speedup Bonsai 1.7B pp512 142.517 ± 0.589 186.373 ± 1.582 1.31× Bonsai 1.7B tg128 70.435 ± 2.061 68.422 ± 9.055 0.97× Bonsai 4B pp512 53.430 ± 2.266 71.247 ± 1.925 1.33× Bonsai 4B tg128 31.655 ± 2.652 38.523 ± 3.820 1.22</description>
       <category>community-feedback</category>
       <category>use-cases</category>
       <category>emerging-signals</category>
