@@ -6,7 +6,31 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 07:37:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:46:37 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI · rust-v0.176.0-alpha.27</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27</guid>
+      <pubDate>Sun, 06 Dec 2026 20:46:37 +0000</pubDate>
+      <description>Release 0.176.0-alpha.27</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.26</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26</guid>
+      <pubDate>Sun, 06 Dec 2026 18:35:08 +0000</pubDate>
+      <description>Release 0.176.0-alpha.26</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
     <item>
       <title>OpenAI · 0.176.0-alpha.25</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25</link>
@@ -2382,30 +2406,6 @@
       <category>developer-tools</category>
       <category>T1</category>
       <category>github</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · I run a daily isekai guessing-game pipeline on a DGX Spark with Qwen3.6-35B-A3B (vLLM) and Qwen-Image (ComfyUI, fp8)</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xx3ek2/i_run_a_daily_isekai_guessinggame_pipeline_on_a/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xx3ek2/i_run_a_daily_isekai_guessinggame_pipeline_on_a/</guid>
-      <pubDate>Sun, 15 Nov 2026 18:50:29 +0000</pubDate>
-      <description>This is a hobby project, not a product pitch. I saw a TikTok where people rewrote famous movies and games as over-long isekai light-novel titles, and I wanted to see how far I could take that with local models. The game is at https://itsisekai.com . Five quests a day, guess the original. Hardware. NVIDIA DGX Spark (GB10, 20 Arm cores, 121 GB unified memory), set up as a self-hosted GitHub Actions</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · [audio.cpp] SoulX-FlashHead + LFM3-Audio + OWSM v4 = Real-Time Local Avatar Chat</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xx2vi0/audiocpp_soulxflashhead_lfm3audio_owsm_v4/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xx2vi0/audiocpp_soulxflashhead_lfm3audio_owsm_v4/</guid>
-      <pubDate>Sun, 15 Nov 2026 18:29:39 +0000</pubDate>
-      <description>In audio.cpp 0.9.5 you can try this new avatar voice chat "app" in the WebUI. The pipeline combines 3 models: SoulX-FlashHead for real-time talking head generation, OWSM v4 for transcribing speech input to text, and LFM3-Audio for conversational responses and TTS. LFM3-Audio is actually called twice. The speech-to-speech path only provides one voice. We use the LFM3-Audio TTS to synthesize the S2S</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
     </item>
   </channel>
 </rss>
