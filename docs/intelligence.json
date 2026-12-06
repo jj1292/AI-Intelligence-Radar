@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:51:07.639241+00:00",
+  "updated_at": "2026-12-06T10:22:36.177750+00:00",
   "categories": {
     "agent": "个人 Agent",
     "industry": "AI 公司与创业团队",
@@ -49,7 +49,7 @@
       "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center",
       "category": "industry",
       "region": "美国",
-      "published_at": "2026-12-05T15:50:23+00:00",
+      "published_at": "2026-12-05T10:52:42+00:00",
       "sources": [
         {
           "source": "OpenAI Help Center",
@@ -71,7 +71,7 @@
       "published_at": "2026-12-05T09:37:00+00:00",
       "sources": [
         {
-          "source": "36Kr",
+          "source": "36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyX29LTVY4RnI2ZGRSR00ybUJueGpQUFBWaGFyeEgzdEdzSzZBdklQSndZZVBVazNDWElOemtPMXBRUFBCN1AzLVJhcnd3QQ?oc=5",
           "kind": "news"
         }
@@ -169,22 +169,6 @@
       "event_id": "b3b3427cdb80b7d0"
     },
     {
-      "id": "079cc6967014a43d",
-      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
-      "category": "health",
-      "region": "",
-      "published_at": "2026-12-03T16:49:42+00:00",
-      "sources": [
-        {
-          "source": "Healthcare Dive",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa3RVTVF1aFdTa3N1cDR2ZENlMUJzbTVRekIwaFREUjIySXZJa2Z6NVZqVzJ2VEk0RTliaWRIbndYQU43Mm9CcE5qMUstNU1aa2VfMUp2cEJWYjEwUDFPTUxIaUQxeHdzT005Si1wSjNFQjliUEZsazJ1SWh4SVVJVUc2Ny0wYnNKbWd5OFpMcXZCV0FPSmNUZWxUbHZKLXE5ai1DRVd1NzdtdDQ?oc=5",
-          "kind": "news"
-        }
-      ],
-      "morning": null,
-      "event_id": "079cc6967014a43d"
-    },
-    {
       "id": "7f15dd8a6facdca3",
       "title": "Hospital use of generative AI explodes, data show",
       "category": "health",
@@ -201,7 +185,34 @@
       "event_id": "7f15dd8a6facdca3"
     }
   ],
-  "signals": [],
+  "signals": [
+    {
+      "id": "1c9c9f3e92136d4e",
+      "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
+      "category": "industry",
+      "region": "美国",
+      "published_at": "2026-12-05T09:37:00+00:00",
+      "sources": [
+        {
+          "source": "36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyX29LTVY4RnI2ZGRSR00ybUJueGpQUFBWaGFyeEgzdEdzSzZBdklQSndZZVBVazNDWElOemtPMXBRUFBCN1AzLVJhcnd3QQ?oc=5",
+          "kind": "news"
+        },
+        {
+          "source": "36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyX29LTVY4RnI2ZGRSR00ybUJueGpQUFBWaGFyeEgzdEdzSzZBdklQSndZZVBVazNDWElOemtPMXBRUFBCN1AzLVJhcnd3QQ?oc=5",
+          "kind": "news"
+        }
+      ],
+      "morning": {
+        "date": "2026-12-06",
+        "id": "1c9c9f3e92136d4e"
+      },
+      "event_id": "1c9c9f3e92136d4e",
+      "reports": 2,
+      "insight": null
+    }
+  ],
   "agent_themes": [
     {
       "title": "跨应用执行与授权",
@@ -269,7 +280,7 @@
             {
               "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
               "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyX29LTVY4RnI2ZGRSR00ybUJueGpQUFBWaGFyeEgzdEdzSzZBdklQSndZZVBVazNDWElOemtPMXBRUFBCN1AzLVJhcnd3QQ?oc=5",
-              "source": "36Kr",
+              "source": "36氪",
               "published_at": "2026-12-05T09:37:00+00:00",
               "type": "模型与研究"
             }
@@ -294,7 +305,7 @@
             {
               "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
               "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyX29LTVY4RnI2ZGRSR00ybUJueGpQUFBWaGFyeEgzdEdzSzZBdklQSndZZVBVazNDWElOemtPMXBRUFBCN1AzLVJhcnd3QQ?oc=5",
-              "source": "36Kr",
+              "source": "36氪",
               "published_at": "2026-12-05T09:37:00+00:00",
               "type": "模型与研究"
             }
