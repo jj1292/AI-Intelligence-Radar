@@ -7,11 +7,311 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "title": "OpenAI · rust-v0.176.0-alpha.45",
+      "content_text": "Release 0.176.0-alpha.45",
+      "date_published": "2026-12-09T00:01:37+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.45"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+      "title": "OpenAI · 0.175.0-alpha.28.1",
+      "content_text": "Release 0.175.0-alpha.28.1",
+      "date_published": "2026-12-08T23:53:09+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.175.0-alpha.28.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "title": "Google · Release v0.73.0",
+      "content_text": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 fix(core): inspect shell",
+      "date_published": "2026-12-08T22:45:44+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefre"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
+      "title": "Google · Release v0.74.0-preview.0",
+      "content_text": "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in #30594 chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPier",
+      "date_published": "2026-12-08T22:33:52+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 2,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspac"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "title": "Anthropic · v2.1.340",
+      "content_text": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't sav",
+      "date_published": "2026-12-08T22:05:51+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Conso"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "title": "OpenAI · 0.176.0-alpha.44",
+      "content_text": "Release 0.176.0-alpha.44",
+      "date_published": "2026-12-08T19:41:08+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.44"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+      "title": "OpenAI · 0.176.0-alpha.43",
+      "content_text": "Release 0.176.0-alpha.43",
+      "date_published": "2026-12-08T16:52:53+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.43"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+      "title": "OpenAI · 0.176.0-alpha.42",
+      "content_text": "Release 0.176.0-alpha.42",
+      "date_published": "2026-12-08T14:06:13+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.42"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+      "title": "OpenAI · 0.176.0-alpha.41",
+      "content_text": "Release 0.176.0-alpha.41",
+      "date_published": "2026-12-08T12:18:38+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.41"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+      "title": "OpenAI · 0.176.0-alpha.40",
+      "content_text": "Release 0.176.0-alpha.40",
+      "date_published": "2026-12-08T08:12:11+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.40"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
-      "title": "OpenAI · rust-v0.176.0-alpha.39",
+      "title": "OpenAI · 0.176.0-alpha.39",
       "content_text": "Release 0.176.0-alpha.39",
-      "date_published": "2026-12-08T02:57:12+00:00",
+      "date_published": "2026-12-08T04:16:16+00:00",
       "authors": [
         {
           "name": "OpenAI"
@@ -5703,306 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "submitted by /u/ThereWas to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxg12n/release_qwen3827bperplexingpegasusheretic_unified/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxg12n/release_qwen3827bperplexingpegasusheretic_unified/",
-      "title": "Selected Reddit communities · [Release] Qwen3.8-27B-Perplexing-Pegasus-Heretic: Unified vision + typed decider + abliterated weights for local agent stacks (GGUF, AutoRound, NVFP4)",
-      "content_text": "Hey everyone, While building and testing WebBrain with local models, getting reliable agent performance usually required keeping two or three separate models in memory at once: * A vision model to inspect and parse browser/UI state * A fast typed-decision model for structured routing and scoring * An abliterated / uncensored model so realistic web workflows do not randomly choke on false-positive",
-      "date_published": "2026-11-16T04:22:20+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hey everyone, While building and testing WebBrain with local models, getting reliable agent performance usually required keeping two or three separate models in memory at once: * A vision model to inspect and parse browser/UI state * A fast"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxfv69/im_starting_to_think_a_specialized_4b_is_enough/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxfv69/im_starting_to_think_a_specialized_4b_is_enough/",
-      "title": "Selected Reddit communities · I'm starting to think a specialized 4B is enough for most of the tasks I'd use an LLM for",
-      "content_text": "When I started training Qwen3.5-4B-3D-Coder , I honestly wasn't sure it would work. Now, after that model and the GLB asset version, I'm starting to think I underestimated how much these smaller models can actually learn. My impression is that a 4B model might be enough for most practical tasks if you train it specifically for the job. Generating 3D assets, building and orchestrating complex scene",
-      "date_published": "2026-11-16T04:13:31+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "When I started training Qwen3.5-4B-3D-Coder , I honestly wasn't sure it would work. Now, after that model and the GLB asset version, I'm starting to think I underestimated how much these smaller models can actually learn. My impression is t"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxfcr6/github_icryoglmtandem_glm53flash_on_two_mac/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxfcr6/github_icryoglmtandem_glm53flash_on_two_mac/",
-      "title": "Selected Reddit communities · GitHub - icryo/GLM-Tandem: GLM-5.3-Flash on two Mac Studios, tensor-parallel: about 140 tokens/s on fresh prose",
-      "content_text": "Workload tok/s Fresh prose, temperature 0.6 141–146 Fresh prose, temperature 0 141 Chat fixture (256 tokens), T=0 / T=1 143 / 140 Code fixture (256 tokens), T=0 / T=1 157 / 146 JSON extraction 148 Add docstrings, whole file back 210 Code edit, whole file back 219 Request with an image 133–136 (measured before the last change) Several requests at once (total tokens/s including prompt time, 300-toke",
-      "date_published": "2026-11-16T03:46:33+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Workload tok/s Fresh prose, temperature 0.6 141–146 Fresh prose, temperature 0 141 Chat fixture (256 tokens), T=0 / T=1 143 / 140 Code fixture (256 tokens), T=0 / T=1 157 / 146 JSON extraction 148 Add docstrings, whole file back 210 Code ed"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxf75n/what_models_should_i_backup_if_huggingface_what/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxf75n/what_models_should_i_backup_if_huggingface_what/",
-      "title": "Selected Reddit communities · What models should I backup if Huggingface... What if they already started?",
-      "content_text": "Let me start by saying what is happening may not be intentionally malicious and just an effort to load balance their servers to serve as many as possible. That said, I have seen a pattern where less well known models download 3-4 times slower, if not infinitely slower (one model exceeded an hour when I quit). Most recently, a Glimmer based model was going to take an hour to download, and it was on",
-      "date_published": "2026-11-16T03:38:13+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Let me start by saying what is happening may not be intentionally malicious and just an effort to load balance their servers to serve as many as possible. That said, I have seen a pattern where less well known models download 3-4 times slow"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxen8a/sam_altman_is_a_liar_who_uses_scaremongering_to/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxen8a/sam_altman_is_a_liar_who_uses_scaremongering_to/",
-      "title": "Selected Reddit communities · Sam Altman is a liar who uses scaremongering to campaign against open source AI.",
-      "content_text": "submitted by /u/Winter-Track-4793 to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T03:09:29+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/Winter-Track-4793 to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxellh/gpt6_astra_led_proof_for_candidate_lattice/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxellh/gpt6_astra_led_proof_for_candidate_lattice/",
-      "title": "Selected Reddit communities · GPT-6 Astra led proof for candidate lattice definition of the Standard Model",
-      "content_text": "https://runtimewire.com/article/gpt-6-astra-candidate-lattice-standard-model submitted by /u/ryanmerket to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T03:07:09+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "https://runtimewire.com/article/gpt-6-astra-candidate-lattice-standard-model submitted by /u/ryanmerket to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxdsoz/chatgpt_vs_chatgpt_plus_is_chatgpt_enough/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxdsoz/chatgpt_vs_chatgpt_plus_is_chatgpt_enough/",
-      "title": "Selected Reddit communities · ChatGPT Vs ChatGPT Plus, is ChatGPT enough?",
-      "content_text": "I want to know if I need ChatGPT Plus or ChatGPT is enough. All I do is ask questions and generate images, someone told me ChatGPT Plus was faster so I started paying last month. Do I need to pay or the free version is enough. This is what my account showing so that might tell what I’m using I guess. In a week I might generate 5 images and ask 20 questions I’m not deep into AI, I just ask question",
-      "date_published": "2026-11-16T02:26:40+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "I want to know if I need ChatGPT Plus or ChatGPT is enough. All I do is ask questions and generate images, someone told me ChatGPT Plus was faster so I started paying last month. Do I need to pay or the free version is enough. This is what "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxdn31/my_ignis_server_qwen3827b_262k_context_now_runs/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxdn31/my_ignis_server_qwen3827b_262k_context_now_runs/",
-      "title": "Selected Reddit communities · My Ignis server (Qwen3.8-27B 262k context) now runs on RTX 3090/4090 and 16 GB RTX 40 cards. looking for testers",
-      "content_text": "I've been working on ignis , an inference server for Qwen3.8 that I use to run coding agents locally. It's meant to run on the machine you're already working on, Windows or Linux, sharing the card with your desktop, not on a dedicated box. So most of the work went into what matters when it sits next to your IDE all day, more than into peak tok/s. Some examples. At start it reads how much VRAM is f",
-      "date_published": "2026-11-16T02:19:05+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "I've been working on ignis , an inference server for Qwen3.8 that I use to run coding agents locally. It's meant to run on the machine you're already working on, Windows or Linux, sharing the card with your desktop, not on a dedicated box. "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxc9hj/you_can_now_generate_and_edit_gifs_with_chatgpt/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxc9hj/you_can_now_generate_and_edit_gifs_with_chatgpt/",
-      "title": "Selected Reddit communities · You can now generate and edit GIFs with ChatGPT - here's how - Engadget",
-      "content_text": "submitted by /u/ThereWas to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T01:11:40+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/ThereWas to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/MachineLearning/comments/1xxc63w/social_simulation_with_llms_from_proxies_to/",
-      "url": "https://www.reddit.com/r/MachineLearning/comments/1xxc63w/social_simulation_with_llms_from_proxies_to/",
-      "title": "Selected Reddit communities · Social Simulation with LLMs - From Proxies to Population (CFP @ AAAI'27) Due Nov. 20 [R]",
-      "content_text": "Say you simulate a population of LLM agents and get polarization, norm formation or an information cascade. How do you know the population produced it, and not the prompt, the base model or something memorized from pretraining? That attribution problem is the focus of the 3rd Workshop on Social Simulation with LLMs (Social Sim’27), held at AAAI-27 in Montréal (Feb 22 or 23, 2027). We’re looking fo",
-      "date_published": "2026-11-16T01:07:01+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Say you simulate a population of LLM agents and get polarization, norm formation or an information cascade. How do you know the population produced it, and not the prompt, the base model or something memorized from pretraining? That attribu"
         ]
       }
     }

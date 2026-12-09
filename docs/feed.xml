@@ -6,12 +6,132 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 02:57:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:01:37 +0000</lastBuildDate>
     <item>
-      <title>OpenAI · rust-v0.176.0-alpha.39</title>
+      <title>OpenAI · rust-v0.176.0-alpha.45</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:37 +0000</pubDate>
+      <description>Release 0.176.0-alpha.45</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.175.0-alpha.28.1</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1</guid>
+      <pubDate>Tue, 08 Dec 2026 23:53:09 +0000</pubDate>
+      <description>Release 0.175.0-alpha.28.1</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Google · Release v0.73.0</title>
+      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0</link>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0</guid>
+      <pubDate>Tue, 08 Dec 2026 22:45:44 +0000</pubDate>
+      <description>What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 fix(core): inspect shell</description>
+      <category>gemini</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Google · Release v0.74.0-preview.0</title>
+      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0</link>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0</guid>
+      <pubDate>Tue, 08 Dec 2026 22:33:52 +0000</pubDate>
+      <description>What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in #30594 chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPier</description>
+      <category>gemini</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Anthropic · v2.1.340</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.340</link>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.340</guid>
+      <pubDate>Tue, 08 Dec 2026 22:05:51 +0000</pubDate>
+      <description>What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't sav</description>
+      <category>claude-code</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.44</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44</guid>
+      <pubDate>Tue, 08 Dec 2026 19:41:08 +0000</pubDate>
+      <description>Release 0.176.0-alpha.44</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.43</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43</guid>
+      <pubDate>Tue, 08 Dec 2026 16:52:53 +0000</pubDate>
+      <description>Release 0.176.0-alpha.43</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.42</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42</guid>
+      <pubDate>Tue, 08 Dec 2026 14:06:13 +0000</pubDate>
+      <description>Release 0.176.0-alpha.42</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.41</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41</guid>
+      <pubDate>Tue, 08 Dec 2026 12:18:38 +0000</pubDate>
+      <description>Release 0.176.0-alpha.41</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.40</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40</guid>
+      <pubDate>Tue, 08 Dec 2026 08:12:11 +0000</pubDate>
+      <description>Release 0.176.0-alpha.40</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.39</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39</link>
       <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39</guid>
-      <pubDate>Tue, 08 Dec 2026 02:57:12 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 04:16:16 +0000</pubDate>
       <description>Release 0.176.0-alpha.39</description>
       <category>codex</category>
       <category>coding-agents</category>
@@ -2281,126 +2401,6 @@
       <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xxh1tf/nvidias_problem_openai_is_90_plus_percent_nvidia/</guid>
       <pubDate>Mon, 16 Nov 2026 05:18:26 +0000</pubDate>
       <description>submitted by /u/ThereWas to r/OpenAI [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · [Release] Qwen3.8-27B-Perplexing-Pegasus-Heretic: Unified vision + typed decider + abliterated weights for local agent stacks (GGUF, AutoRound, NVFP4)</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxg12n/release_qwen3827bperplexingpegasusheretic_unified/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxg12n/release_qwen3827bperplexingpegasusheretic_unified/</guid>
-      <pubDate>Mon, 16 Nov 2026 04:22:20 +0000</pubDate>
-      <description>Hey everyone, While building and testing WebBrain with local models, getting reliable agent performance usually required keeping two or three separate models in memory at once: * A vision model to inspect and parse browser/UI state * A fast typed-decision model for structured routing and scoring * An abliterated / uncensored model so realistic web workflows do not randomly choke on false-positive</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · I'm starting to think a specialized 4B is enough for most of the tasks I'd use an LLM for</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxfv69/im_starting_to_think_a_specialized_4b_is_enough/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxfv69/im_starting_to_think_a_specialized_4b_is_enough/</guid>
-      <pubDate>Mon, 16 Nov 2026 04:13:31 +0000</pubDate>
-      <description>When I started training Qwen3.5-4B-3D-Coder , I honestly wasn't sure it would work. Now, after that model and the GLB asset version, I'm starting to think I underestimated how much these smaller models can actually learn. My impression is that a 4B model might be enough for most practical tasks if you train it specifically for the job. Generating 3D assets, building and orchestrating complex scene</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · GitHub - icryo/GLM-Tandem: GLM-5.3-Flash on two Mac Studios, tensor-parallel: about 140 tokens/s on fresh prose</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxfcr6/github_icryoglmtandem_glm53flash_on_two_mac/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxfcr6/github_icryoglmtandem_glm53flash_on_two_mac/</guid>
-      <pubDate>Mon, 16 Nov 2026 03:46:33 +0000</pubDate>
-      <description>Workload tok/s Fresh prose, temperature 0.6 141–146 Fresh prose, temperature 0 141 Chat fixture (256 tokens), T=0 / T=1 143 / 140 Code fixture (256 tokens), T=0 / T=1 157 / 146 JSON extraction 148 Add docstrings, whole file back 210 Code edit, whole file back 219 Request with an image 133–136 (measured before the last change) Several requests at once (total tokens/s including prompt time, 300-toke</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · What models should I backup if Huggingface... What if they already started?</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxf75n/what_models_should_i_backup_if_huggingface_what/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxf75n/what_models_should_i_backup_if_huggingface_what/</guid>
-      <pubDate>Mon, 16 Nov 2026 03:38:13 +0000</pubDate>
-      <description>Let me start by saying what is happening may not be intentionally malicious and just an effort to load balance their servers to serve as many as possible. That said, I have seen a pattern where less well known models download 3-4 times slower, if not infinitely slower (one model exceeded an hour when I quit). Most recently, a Glimmer based model was going to take an hour to download, and it was on</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Sam Altman is a liar who uses scaremongering to campaign against open source AI.</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xxen8a/sam_altman_is_a_liar_who_uses_scaremongering_to/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xxen8a/sam_altman_is_a_liar_who_uses_scaremongering_to/</guid>
-      <pubDate>Mon, 16 Nov 2026 03:09:29 +0000</pubDate>
-      <description>submitted by /u/Winter-Track-4793 to r/OpenAI [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · GPT-6 Astra led proof for candidate lattice definition of the Standard Model</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xxellh/gpt6_astra_led_proof_for_candidate_lattice/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xxellh/gpt6_astra_led_proof_for_candidate_lattice/</guid>
-      <pubDate>Mon, 16 Nov 2026 03:07:09 +0000</pubDate>
-      <description>https://runtimewire.com/article/gpt-6-astra-candidate-lattice-standard-model submitted by /u/ryanmerket to r/OpenAI [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · ChatGPT Vs ChatGPT Plus, is ChatGPT enough?</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xxdsoz/chatgpt_vs_chatgpt_plus_is_chatgpt_enough/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xxdsoz/chatgpt_vs_chatgpt_plus_is_chatgpt_enough/</guid>
-      <pubDate>Mon, 16 Nov 2026 02:26:40 +0000</pubDate>
-      <description>I want to know if I need ChatGPT Plus or ChatGPT is enough. All I do is ask questions and generate images, someone told me ChatGPT Plus was faster so I started paying last month. Do I need to pay or the free version is enough. This is what my account showing so that might tell what I’m using I guess. In a week I might generate 5 images and ask 20 questions I’m not deep into AI, I just ask question</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · My Ignis server (Qwen3.8-27B 262k context) now runs on RTX 3090/4090 and 16 GB RTX 40 cards. looking for testers</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxdn31/my_ignis_server_qwen3827b_262k_context_now_runs/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxdn31/my_ignis_server_qwen3827b_262k_context_now_runs/</guid>
-      <pubDate>Mon, 16 Nov 2026 02:19:05 +0000</pubDate>
-      <description>I've been working on ignis , an inference server for Qwen3.8 that I use to run coding agents locally. It's meant to run on the machine you're already working on, Windows or Linux, sharing the card with your desktop, not on a dedicated box. So most of the work went into what matters when it sits next to your IDE all day, more than into peak tok/s. Some examples. At start it reads how much VRAM is f</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · You can now generate and edit GIFs with ChatGPT - here's how - Engadget</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xxc9hj/you_can_now_generate_and_edit_gifs_with_chatgpt/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xxc9hj/you_can_now_generate_and_edit_gifs_with_chatgpt/</guid>
-      <pubDate>Mon, 16 Nov 2026 01:11:40 +0000</pubDate>
-      <description>submitted by /u/ThereWas to r/OpenAI [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Social Simulation with LLMs - From Proxies to Population (CFP @ AAAI'27) Due Nov. 20 [R]</title>
-      <link>https://www.reddit.com/r/MachineLearning/comments/1xxc63w/social_simulation_with_llms_from_proxies_to/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1xxc63w/social_simulation_with_llms_from_proxies_to/</guid>
-      <pubDate>Mon, 16 Nov 2026 01:07:01 +0000</pubDate>
-      <description>Say you simulate a population of LLM agents and get polarization, norm formation or an information cascade. How do you know the population produced it, and not the prompt, the base model or something memorized from pretraining? That attribution problem is the focus of the 3rd Workshop on Social Simulation with LLMs (Social Sim’27), held at AAAI-27 in Montréal (Feb 22 or 23, 2027). We’re looking fo</description>
       <category>community-feedback</category>
       <category>use-cases</category>
       <category>emerging-signals</category>
