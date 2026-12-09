@@ -7,11 +7,131 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+      "title": "OpenAI · 0.177.0-alpha.2",
+      "content_text": "Release 0.177.0-alpha.2",
+      "date_published": "2026-12-09T12:09:32+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.2"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "title": "OpenAI · 0.175.0",
+      "content_text": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals. ( #65216 ) C",
+      "date_published": "2026-12-09T01:56:07+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdir"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16",
+      "title": "Google · Release v0.73.0-nightly.20261209.g47337ee16",
+      "content_text": "What's Changed chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in #30672 Full Changelog : v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16",
+      "date_published": "2026-12-09T01:26:13+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in #30672 Full Changelog : v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "title": "OpenAI · 0.177.0-alpha.1",
+      "content_text": "Release 0.177.0-alpha.1",
+      "date_published": "2026-12-09T01:24:32+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.1"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
-      "title": "OpenAI · rust-v0.176.0-alpha.45",
+      "title": "OpenAI · 0.176.0-alpha.45",
       "content_text": "Release 0.176.0-alpha.45",
-      "date_published": "2026-12-09T00:01:37+00:00",
+      "date_published": "2026-12-09T01:13:21+00:00",
       "authors": [
         {
           "name": "OpenAI"
@@ -5883,126 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.171.0-alpha.8"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxibeh/new_aa_ranking_qwen38fn_better_than_glm53flash/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxibeh/new_aa_ranking_qwen38fn_better_than_glm53flash/",
-      "title": "Selected Reddit communities · New AA ranking Qwen3.8-FN better than GLM-5.3-Flash?",
-      "content_text": "Thoughts on Qwen3.8-Flash-Next scoring better than GLM-5.3-flash? I've always experienced GLM5.3-Flash to give better responses submitted by /u/CryMoreT_T to r/LocalLLaMA [link] [comments]",
-      "date_published": "2026-11-16T06:32:08+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Thoughts on Qwen3.8-Flash-Next scoring better than GLM-5.3-flash? I've always experienced GLM5.3-Flash to give better responses submitted by /u/CryMoreT_T to r/LocalLLaMA [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxi6br/i_have_access_to_two_systems_i_dont_know_which/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxi6br/i_have_access_to_two_systems_i_dont_know_which/",
-      "title": "Selected Reddit communities · I have access to two systems, I don't know which one is better for LocalLLM. Please help!",
-      "content_text": "Hi, I can make two systems with the parts that I have: 12600k / 64GB DDR4 / 3x3060 12GB 7950X3D / 32GB DDR5 / 3x3060 12GB + 1x4060 8GB I've been consulting Claude and Gemini for which is better, but I can't really decide which i should go for. I'm thinking of setting them up with either llama.cpp or strata. This is for my work, so agentic document creation, and output quality is important. I'm als",
-      "date_published": "2026-11-16T06:23:47+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hi, I can make two systems with the parts that I have: 12600k / 64GB DDR4 / 3x3060 12GB 7950X3D / 32GB DDR5 / 3x3060 12GB + 1x4060 8GB I've been consulting Claude and Gemini for which is better, but I can't really decide which i should go f"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxhubd/what_you_all_guys_think/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxhubd/what_you_all_guys_think/",
-      "title": "Selected Reddit communities · What you all guys think?",
-      "content_text": "submitted by /u/Open_Philosophy_1016 to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T06:04:08+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/Open_Philosophy_1016 to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxh1tf/nvidias_problem_openai_is_90_plus_percent_nvidia/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxh1tf/nvidias_problem_openai_is_90_plus_percent_nvidia/",
-      "title": "Selected Reddit communities · Nvidia’s Problem: OpenAI Is “90 Plus Percent Nvidia,” and It’s the Lab Burning Cash",
-      "content_text": "submitted by /u/ThereWas to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T05:18:26+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/ThereWas to r/OpenAI [link] [comments]"
         ]
       }
     }
