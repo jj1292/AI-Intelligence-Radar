@@ -7,6 +7,186 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+      "title": "OpenAI · rust-v0.177.0-alpha.2.1",
+      "content_text": "Release 0.177.0-alpha.2.1",
+      "date_published": "2026-12-10T03:32:53+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.2.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "title": "OpenAI · 0.177.0-alpha.4",
+      "content_text": "Release 0.177.0-alpha.4",
+      "date_published": "2026-12-10T02:44:29+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.4"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "title": "Google · Release v0.75.0-nightly.20261210.g35ffa2f5c",
+      "content_text": "What's Changed chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in #30695 Changelog for v0.74.0-preview.0 by @gemini-cli-robot in #30693 Changelog for v0.73.0 by @gemini-cli-robot in #30694 fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in #30713 fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude prox",
+      "date_published": "2026-12-10T01:25:41+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in #30695 Changelog for v0.74.0-preview.0 by @gemini-cli-robot in #30693 Changelog for v0.73.0 by @gemini-cli-robot in #30694 fix(cli): w"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+      "title": "OpenAI · 0.176.0-alpha.10.1",
+      "content_text": "Release 0.176.0-alpha.10.1",
+      "date_published": "2026-12-09T20:35:46+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.176.0-alpha.10.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "title": "Anthropic · v2.1.341",
+      "content_text": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT",
+      "date_published": "2026-12-09T20:25:55+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level o"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "title": "OpenAI · 0.177.0-alpha.3",
+      "content_text": "Release 0.177.0-alpha.3",
+      "date_published": "2026-12-09T20:19:12+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.3"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
       "title": "OpenAI · 0.177.0-alpha.2",
@@ -5823,186 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.171.0-alpha.9"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxy7eb/mihoyo_gamer_a_generalist_game_agent/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxy7eb/mihoyo_gamer_a_generalist_game_agent/",
-      "title": "Selected Reddit communities · miHoYo Gamer: A Generalist Game Agent",
-      "content_text": "submitted by /u/BinarySplit to r/LocalLLaMA [link] [comments]",
-      "date_published": "2026-11-16T19:11:42+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/BinarySplit to r/LocalLLaMA [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxy666/how_many_servings_of_deepseek_1017_will_you_have/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxy666/how_many_servings_of_deepseek_1017_will_you_have/",
-      "title": "Selected Reddit communities · How many servings of deepseek 1017 will you have?",
-      "content_text": "This just really cracked me up. The Redde app for hermes I guess pulled the deepseek recipe as an actual food recipe. It is a nice format for it though lol. submitted by /u/SadPhilosophy9202 to r/LocalLLaMA [link] [comments]",
-      "date_published": "2026-11-16T19:10:25+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "This just really cracked me up. The Redde app for hermes I guess pulled the deepseek recipe as an actual food recipe. It is a nice format for it though lol. submitted by /u/SadPhilosophy9202 to r/LocalLLaMA [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxxs0a/small_gemma_4_tokenizers_were_recently_updated_by/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxxs0a/small_gemma_4_tokenizers_were_recently_updated_by/",
-      "title": "Selected Reddit communities · Small Gemma 4 tokenizers were recently updated by Google - fix for an issue that caused nonsense output when encountering certain tokens",
-      "content_text": "Gemma 4 E4B as an example, but the same fix was applied to E2B and 12B too. Not sure if this will trickle down to GGUFs submitted by /u/TuskNaPrezydenta2020 to r/LocalLLaMA [link] [comments]",
-      "date_published": "2026-11-16T18:55:18+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Gemma 4 E4B as an example, but the same fix was applied to E2B and 12B too. Not sure if this will trickle down to GGUFs submitted by /u/TuskNaPrezydenta2020 to r/LocalLLaMA [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxxkks/the_only_guy_with_a_conscience/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxxkks/the_only_guy_with_a_conscience/",
-      "title": "Selected Reddit communities · The only guy with a conscience.",
-      "content_text": "submitted by /u/alanskimp to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T18:47:18+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/alanskimp to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxxbt9/open_weight_models_account_for_30_usage_at/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxxbt9/open_weight_models_account_for_30_usage_at/",
-      "title": "Selected Reddit communities · Open weight models account for 30% usage at enterprises to save money",
-      "content_text": "Growing from nearly zero to 30% since July. Models used mostly to reduce costs on high volume workloads (large batch workloads, coding, etc). https://x.com/pwendell/status/2122377964784611636 submitted by /u/Terminator857 to r/LocalLLaMA [link] [comments]",
-      "date_published": "2026-11-16T18:38:24+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Growing from nearly zero to 30% since July. Models used mostly to reduce costs on high volume workloads (large batch workloads, coding, etc). https://x.com/pwendell/status/2122377964784611636 submitted by /u/Terminator857 to r/LocalLLaMA [l"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8",
-      "title": "OpenAI · 0.171.0-alpha.8",
-      "content_text": "Release 0.171.0-alpha.8",
-      "date_published": "2026-11-16T16:30:40+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.171.0-alpha.8"
         ]
       }
     }

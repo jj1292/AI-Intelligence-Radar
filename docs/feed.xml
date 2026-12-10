@@ -6,7 +6,79 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 12:09:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:32:53 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI · rust-v0.177.0-alpha.2.1</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1</guid>
+      <pubDate>Thu, 10 Dec 2026 03:32:53 +0000</pubDate>
+      <description>Release 0.177.0-alpha.2.1</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.177.0-alpha.4</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4</guid>
+      <pubDate>Thu, 10 Dec 2026 02:44:29 +0000</pubDate>
+      <description>Release 0.177.0-alpha.4</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Google · Release v0.75.0-nightly.20261210.g35ffa2f5c</title>
+      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c</link>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c</guid>
+      <pubDate>Thu, 10 Dec 2026 01:25:41 +0000</pubDate>
+      <description>What's Changed chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in #30695 Changelog for v0.74.0-preview.0 by @gemini-cli-robot in #30693 Changelog for v0.73.0 by @gemini-cli-robot in #30694 fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in #30713 fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude prox</description>
+      <category>gemini</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.176.0-alpha.10.1</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1</guid>
+      <pubDate>Wed, 09 Dec 2026 20:35:46 +0000</pubDate>
+      <description>Release 0.176.0-alpha.10.1</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Anthropic · v2.1.341</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.341</link>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.341</guid>
+      <pubDate>Wed, 09 Dec 2026 20:25:55 +0000</pubDate>
+      <description>What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when "defaultMode": "default" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT</description>
+      <category>claude-code</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>OpenAI · 0.177.0-alpha.3</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3</guid>
+      <pubDate>Wed, 09 Dec 2026 20:19:12 +0000</pubDate>
+      <description>Release 0.177.0-alpha.3</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
     <item>
       <title>OpenAI · 0.177.0-alpha.2</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2</link>
@@ -2329,78 +2401,6 @@
       <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9</guid>
       <pubDate>Mon, 16 Nov 2026 19:17:33 +0000</pubDate>
       <description>Release 0.171.0-alpha.9</description>
-      <category>codex</category>
-      <category>coding-agents</category>
-      <category>developer-tools</category>
-      <category>T1</category>
-      <category>github</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · miHoYo Gamer: A Generalist Game Agent</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxy7eb/mihoyo_gamer_a_generalist_game_agent/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxy7eb/mihoyo_gamer_a_generalist_game_agent/</guid>
-      <pubDate>Mon, 16 Nov 2026 19:11:42 +0000</pubDate>
-      <description>submitted by /u/BinarySplit to r/LocalLLaMA [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · How many servings of deepseek 1017 will you have?</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxy666/how_many_servings_of_deepseek_1017_will_you_have/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxy666/how_many_servings_of_deepseek_1017_will_you_have/</guid>
-      <pubDate>Mon, 16 Nov 2026 19:10:25 +0000</pubDate>
-      <description>This just really cracked me up. The Redde app for hermes I guess pulled the deepseek recipe as an actual food recipe. It is a nice format for it though lol. submitted by /u/SadPhilosophy9202 to r/LocalLLaMA [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Small Gemma 4 tokenizers were recently updated by Google - fix for an issue that caused nonsense output when encountering certain tokens</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxxs0a/small_gemma_4_tokenizers_were_recently_updated_by/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxxs0a/small_gemma_4_tokenizers_were_recently_updated_by/</guid>
-      <pubDate>Mon, 16 Nov 2026 18:55:18 +0000</pubDate>
-      <description>Gemma 4 E4B as an example, but the same fix was applied to E2B and 12B too. Not sure if this will trickle down to GGUFs submitted by /u/TuskNaPrezydenta2020 to r/LocalLLaMA [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · The only guy with a conscience.</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xxxkks/the_only_guy_with_a_conscience/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xxxkks/the_only_guy_with_a_conscience/</guid>
-      <pubDate>Mon, 16 Nov 2026 18:47:18 +0000</pubDate>
-      <description>submitted by /u/alanskimp to r/OpenAI [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Open weight models account for 30% usage at enterprises to save money</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xxxbt9/open_weight_models_account_for_30_usage_at/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xxxbt9/open_weight_models_account_for_30_usage_at/</guid>
-      <pubDate>Mon, 16 Nov 2026 18:38:24 +0000</pubDate>
-      <description>Growing from nearly zero to 30% since July. Models used mostly to reduce costs on high volume workloads (large batch workloads, coding, etc). https://x.com/pwendell/status/2122377964784611636 submitted by /u/Terminator857 to r/LocalLLaMA [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>OpenAI · 0.171.0-alpha.8</title>
-      <link>https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8</link>
-      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8</guid>
-      <pubDate>Mon, 16 Nov 2026 16:30:40 +0000</pubDate>
-      <description>Release 0.171.0-alpha.8</description>
       <category>codex</category>
       <category>coding-agents</category>
       <category>developer-tools</category>
