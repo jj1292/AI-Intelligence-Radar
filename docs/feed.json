@@ -7,6 +7,366 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "title": "OpenAI · 0.177.1",
+      "content_text": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "date_published": "2026-12-11T05:55:21+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "title": "OpenAI · 0.176.1",
+      "content_text": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "date_published": "2026-12-11T04:48:01+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "title": "OpenAI · 0.178.0-alpha.3",
+      "content_text": "Release 0.178.0-alpha.3",
+      "date_published": "2026-12-11T03:26:11+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.178.0-alpha.3"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
+      "title": "Google · Release v0.75.0-nightly.20261211.g3b93d2ada",
+      "content_text": "What's Changed fix(core): keep error reports out of the shared temp directory by @Neal006 in #30088 fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in #30712 fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in #30737 New Contributors @Neal006 made their first contribution in #30088 Full Changelog : v0.75.0-nightly",
+      "date_published": "2026-12-11T01:33:36+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(core): keep error reports out of the shared temp directory by @Neal006 in #30088 fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in #30712 fix(core): harden wrapped Git policy "
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "title": "OpenAI · 0.177.0",
+      "content_text": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w and 2dd in Vim mode, alongside new P , X , and S bindings. ( #66562 , #66588 ) View",
+      "date_published": "2026-12-11T00:33:58+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and edito"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "title": "OpenAI · 0.178.0-alpha.2",
+      "content_text": "Release 0.178.0-alpha.2",
+      "date_published": "2026-12-11T00:03:17+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.178.0-alpha.2"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "title": "Anthropic · v2.1.345",
+      "content_text": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup wh",
+      "date_published": "2026-12-10T22:04:55+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shi"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "title": "OpenAI · 0.178.0-alpha.1",
+      "content_text": "Release 0.178.0-alpha.1",
+      "date_published": "2026-12-10T17:37:29+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.178.0-alpha.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1",
+      "title": "OpenAI · rust-v0.179.0-alpha.1",
+      "content_text": "Release 0.179.0-alpha.1",
+      "date_published": "2026-12-10T15:27:07+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.179.0-alpha.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "title": "OpenAI · 0.177.0-alpha.7",
+      "content_text": "Release 0.177.0-alpha.7",
+      "date_published": "2026-12-10T11:00:49+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.7"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "title": "OpenAI · 0.177.0-alpha.6",
+      "content_text": "Release 0.177.0-alpha.6",
+      "date_published": "2026-12-10T08:48:59+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.6"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "title": "OpenAI · 0.177.0-alpha.5",
+      "content_text": "Release 0.177.0-alpha.5",
+      "date_published": "2026-12-10T05:22:29+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.0-alpha.5"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
       "title": "OpenAI · rust-v0.177.0-alpha.2.1",
@@ -5643,366 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "Hey, so I started that project while I still had no idea how to use AI properly or 3D modeling itself. It's supposed to be a modular castle building pack inspired by Burg Kreuzenstein for Cities: Skylines 2. I planned out the single modular"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xy1b2w/branchy_distributed_inference_focused_training/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xy1b2w/branchy_distributed_inference_focused_training/",
-      "title": "Selected Reddit communities · Branchy, distributed inference focused training",
-      "content_text": "Heyy, it's me again, the developer of AI Doomsday Toolbox. This time it's not an app update. ADT already has distributed LLM inference across Android devices, and there is one thing about distributed inference in general that kept bothering me, so I spent the last week testing an idea and I wanted to share what came out, the good and the bad. Usually when we split a model that does not fit in our",
-      "date_published": "2026-11-16T21:07:50+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Heyy, it's me again, the developer of AI Doomsday Toolbox. This time it's not an app update. ADT already has distributed LLM inference across Android devices, and there is one thing about distributed inference in general that kept bothering"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xy14s8/what_is_the_openai_support_email/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xy14s8/what_is_the_openai_support_email/",
-      "title": "Selected Reddit communities · what is the openai support email?",
-      "content_text": "does anybody know? it shows successful transaction however my plan is still the free plan, and an ai support bot isnt gonna fix it, so i need to know who will. https://preview.redd.it/tbsp0gwlg12i1.png?width=1097&format=png&auto=webp&s=1263f797aa5a8d9a6e3611c7b8124afa4e9c034d submitted by /u/Pure-Aardvark-144 to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T21:01:09+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "does anybody know? it shows successful transaction however my plan is still the free plan, and an ai support bot isnt gonna fix it, so i need to know who will. https://preview.redd.it/tbsp0gwlg12i1.png?width=1097&format=png&auto=webp&s=1263"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xy0ryi/something_goes_with_your_local_llm_cli_markdown/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xy0ryi/something_goes_with_your_local_llm_cli_markdown/",
-      "title": "Selected Reddit communities · Something goes with your Local LLM - CLI Markdown viewer with image support?",
-      "content_text": "I run local LLM for myself, and my system is squeezed very much. I am most of the time in my terminal, and when my inference engine is running, I dont have enough free RAM sometimes to open a GUI to view the output of my local models, or review the project documents to know where to go next in my plan. Viewing that in the terminal was not convenient for me, the MD syntax is not as easy on my eyes,",
-      "date_published": "2026-11-16T20:47:40+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "I run local LLM for myself, and my system is squeezed very much. I am most of the time in my terminal, and when my inference engine is running, I dont have enough free RAM sometimes to open a GUI to view the output of my local models, or re"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xy0p4q/2xr9700_and_2x5060ti_with_256gb_ram_where_to_start/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xy0p4q/2xr9700_and_2x5060ti_with_256gb_ram_where_to_start/",
-      "title": "Selected Reddit communities · 2xR9700 and 2x5060TI with 256GB RAM where to start",
-      "content_text": "I just finished my base install of Fedora 45 and the Nvidia driver out of rpmfusion. So all 4 cards are visible under nvidia/amd-smi. I am unsure where to start now. I thought about radiance but there are many repos and forks. do you have some beginner tips what to install/try first. I want to keep the basesystem clean and strictly use podman. submitted by /u/-markusb- to r/LocalLLaMA [link] [comm",
-      "date_published": "2026-11-16T20:44:38+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "I just finished my base install of Fedora 45 and the Nvidia driver out of rpmfusion. So all 4 cards are visible under nvidia/amd-smi. I am unsure where to start now. I thought about radiance but there are many repos and forks. do you have s"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xy0d5o/best_moe_engine/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xy0d5o/best_moe_engine/",
-      "title": "Selected Reddit communities · Best MoE engine?",
-      "content_text": "I had been using Strata for about a month, and it was such a huge improvement over llama.cpp for getting it running smoothly and quickly for hardware. Overtime though, I found that the model would often mistake its own context after a compaction and really overthink things. I just started using Basalt yesterday after being hesitant to switch and set up all my providers and harnesses. Turns out Bas",
-      "date_published": "2026-11-16T20:31:36+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "I had been using Strata for about a month, and it was such a huge improvement over llama.cpp for getting it running smoothly and quickly for hardware. Overtime though, I found that the model would often mistake its own context after a compa"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxzzec/sharing_my_numbers_from_stratas_bench_tool_rtx/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxzzec/sharing_my_numbers_from_stratas_bench_tool_rtx/",
-      "title": "Selected Reddit communities · Sharing my numbers from Strata's bench tool (RTX 3090+2080, 96gb DDR4)",
-      "content_text": "Hardware : RTX 3090 24GB (primary) + RTX 2080 SUPER 8GB (helper for visual model), 96 DDR4 3600 Model : Qwen3.8-Flash-Next, Unsloth UD IQ4_XS Bench results (median, 3 runs): - Chat decode: 80.4 tok/s (range 67.6–87.8, n=9) - Chat first token: 0.47 s - 4K prompt processing: 1,036 tok/s - 16K prompt processing: 1,915 tok/s - Agent session decode: 101.7 tok/s - Agent cache hit: 69.4% - Agent turn fir",
-      "date_published": "2026-11-16T20:17:08+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hardware : RTX 3090 24GB (primary) + RTX 2080 SUPER 8GB (helper for visual model), 96 DDR4 3600 Model : Qwen3.8-Flash-Next, Unsloth UD IQ4_XS Bench results (median, 3 runs): - Chat decode: 80.4 tok/s (range 67.6–87.8, n=9) - Chat first toke"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxzk23/i_am_sick_of_doomposting_about_demise_of_local_ai/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxzk23/i_am_sick_of_doomposting_about_demise_of_local_ai/",
-      "title": "Selected Reddit communities · I am sick of doomposting about demise of local AI",
-      "content_text": "Everywhere I go, Twitter or Reddit, there are tons of rumors or comments how local is dead and we are never getting open weight Qwen 4, despite Qwen team saying explicitly they are coming, or that Qwen 4 is the last open weight generation despite, again, Alibaba commiting to more open weight releases at a conference recently. It's like people just get off on creating a version of reality that is w",
-      "date_published": "2026-11-16T20:01:18+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Everywhere I go, Twitter or Reddit, there are tons of rumors or comments how local is dead and we are never getting open weight Qwen 4, despite Qwen team saying explicitly they are coming, or that Qwen 4 is the last open weight generation d"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxz46x/i_dont_get_all_the_strata_hates_around_here/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxz46x/i_dont_get_all_the_strata_hates_around_here/",
-      "title": "Selected Reddit communities · I don't get all the Strata hates around here",
-      "content_text": "It's free and original developer clearly had a very good understanding of how computer hardware works and fully leveraged that to write something amazing to be able to run large models on average hardware that most people have and can't upgrade due to price gouging from greedy hardware manufacturing companies. If anybody have Mac Studio with 512GB of RAM or 8x3090, who would even bother with this",
-      "date_published": "2026-11-16T19:45:10+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "It's free and original developer clearly had a very good understanding of how computer hardware works and fully leveraged that to write something amazing to be able to run large models on average hardware that most people have and can't upg"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxz12a/anybody_tested_wici_infer/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxz12a/anybody_tested_wici_infer/",
-      "title": "Selected Reddit communities · Anybody tested Wici Infer?",
-      "content_text": "Hi! I've seen some weeks ago posts about Wici wireles Gpu and the approach they invented to serve local models VRam+Ram+SSD with model defragmentation to keep hot experts in fast memory. Today I've seen an Ad for the product. Visited their site and stubled upon Wici Infer, the technology that make possible serving large models on consumer hardware. They give it for free. So asking the commity if a",
-      "date_published": "2026-11-16T19:42:04+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hi! I've seen some weeks ago posts about Wici wireles Gpu and the approach they invented to serve local models VRam+Ram+SSD with model defragmentation to keep hot experts in fast memory. Today I've seen an Ad for the product. Visited their "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxyvpq/how_to_talk_to_a_human/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxyvpq/how_to_talk_to_a_human/",
-      "title": "Selected Reddit communities · How to talk to a human",
-      "content_text": "Do not explain the issue. Assert your right as a subscriber. Sharing after getting nonsense-walled by the AI. https://preview.redd.it/dyrdp06q112i1.png?width=1977&format=png&auto=webp&s=3b52583b1b19e1a2ca8519dcb91bede433be06f7 submitted by /u/OverLordGoldDragon to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T19:36:46+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Do not explain the issue. Assert your right as a subscriber. Sharing after getting nonsense-walled by the AI. https://preview.redd.it/dyrdp06q112i1.png?width=1977&format=png&auto=webp&s=3b52583b1b19e1a2ca8519dcb91bede433be06f7 submitted by "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xxyiu5/safety_policy_update/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xxyiu5/safety_policy_update/",
-      "title": "Selected Reddit communities · Safety policy update?",
-      "content_text": "Did they tweak the safety policy again? I was working on an app to put my martial arts school curriculums in one place for the other instructors and now it’s refusing, and it’s basically soft punting all my martial arts related work. It’s a kids class. I teach this to children, and 6.1sol won’t engage with it. submitted by /u/Diphon to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T19:23:39+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Did they tweak the safety policy again? I was working on an app to put my martial arts school curriculums in one place for the other instructors and now it’s refusing, and it’s basically soft punting all my martial arts related work. It’s a"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9",
-      "title": "OpenAI · 0.171.0-alpha.9",
-      "content_text": "Release 0.171.0-alpha.9",
-      "date_published": "2026-11-16T19:17:33+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.171.0-alpha.9"
         ]
       }
     }
