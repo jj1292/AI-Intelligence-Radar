@@ -1,33 +1,21 @@
 {
-  "start": "2026-11-24",
-  "end": "2026-12-07",
+  "start": "2026-11-28",
+  "end": "2026-12-11",
   "totals": {
-    "journal": 3,
+    "journal": 5,
     "preprint": 3
   },
   "themes": [
     {
-      "label": "模型评测、安全与可靠性",
-      "journal": 1,
-      "preprint": 1,
-      "examples": [
-        {
-          "title": "Safety and accuracy diverge across deployment conditions in clinical large language models.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43104005/"
-        },
-        {
-          "title": "Can a Large Language Model Replace Human Reviewers in Grading Online Patient Education? A Validation Study Using GI Procedure Webpages",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1382855"
-        }
-      ]
-    },
-    {
       "label": "影像与辅助诊断",
-      "journal": 1,
-      "preprint": 1,
+      "journal": 2,
+      "preprint": 2,
       "examples": [
+        {
+          "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161440/"
+        },
         {
           "title": "Evaluating speech markers for diagnostic and symptom classification in affective and psychotic disorders.",
           "kind": "journal",
@@ -37,18 +25,40 @@
           "title": "Effects of large language model assistance on subspecialist accuracy and confidence in vestibular diagnosis",
           "kind": "preprint",
           "url": "https://europepmc.org/article/PPR/PPR1382942"
+        },
+        {
+          "title": "Artificial Intelligence Diagnostic System of Musculoskeletal Traumas: Exploring Image Size and Data Volume",
+          "kind": "preprint",
+          "url": "https://europepmc.org/article/PPR/PPR1389110"
         }
       ]
     },
     {
       "label": "临床工作流与决策支持",
+      "journal": 2,
+      "preprint": 0,
+      "examples": [
+        {
+          "title": "Enhancing academic peer review through AI-human hybrid workflows.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43145097/"
+        },
+        {
+          "title": "Patient interaction with AI based decision support systems in transplant care: Implications for relational design.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161343/"
+        }
+      ]
+    },
+    {
+      "label": "模型评测、安全与可靠性",
       "journal": 0,
       "preprint": 1,
       "examples": [
         {
-          "title": "Large Language Model Extraction and Inference of Physician Global Assessment from Clinical Notes in Juvenile Idiopathic Arthritis",
+          "title": "Can a Large Language Model Replace Human Reviewers in Grading Online Patient Education? A Validation Study Using GI Procedure Webpages",
           "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1376773"
+          "url": "https://europepmc.org/article/PPR/PPR1382855"
         }
       ]
     },
@@ -71,13 +81,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 260,
-      "retrieved": 118,
+      "matched": 319,
+      "retrieved": 121,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 358,
+      "matched": 363,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
