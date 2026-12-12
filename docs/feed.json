@@ -7,6 +7,126 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+      "title": "Google · Release v0.75.0-nightly.20261212.g2ecf9dce4",
+      "content_text": "What's Changed fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in #30731 fix(core): recognize symlinked agent markdown files by @duvanka-prasad in #30722 fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in #30750 fix(core,cli): validate Vertex region format and workspace .env loading by @jvarg",
+      "date_published": "2026-12-12T01:16:46+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in #30731 fix(core): recognize symlinked agent markdown files by @duvanka-prasad in #30722 fix(core): skip unrecog"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "title": "OpenAI · 0.177.3",
+      "content_text": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( #67276 ) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3",
+      "date_published": "2026-12-11T23:28:18+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode o"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "title": "Anthropic · v2.1.346",
+      "content_text": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS , which puts custom and appended system prompts on OpenTelemetry trace spans",
+      "date_published": "2026-12-11T19:54:56+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or sec"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+      "title": "OpenAI · rust-v0.177.2",
+      "content_text": "Release 0.177.2",
+      "date_published": "2026-12-11T19:32:44+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.177.2"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
       "title": "OpenAI · 0.177.1",
@@ -5883,126 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "What's one automation you wish you had that would make running or growing your business easier? I'll start. For me, it was finding a way to automate prospecting without sending generic cold emails. I wanted something that could find busines"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xy1jc0/anthropic_fear_mongering/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xy1jc0/anthropic_fear_mongering/",
-      "title": "Selected Reddit communities · Anthropic- fear mongering",
-      "content_text": "Hot take: Anthropic’s AI \"fear-mongering\" was never about near-term reality—it was a strategic play to manufacture hype for a $1T valuation. Now, with AI stocks dipping and Nvidia’s reassurances failing to calm the market, the gap between what AI can actually do today vs. the panic they sold is obvious. Will they still crack the $1T mark? submitted by /u/Wild-Ad-7514 to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T21:16:28+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hot take: Anthropic’s AI \"fear-mongering\" was never about near-term reality—it was a strategic play to manufacture hype for a $1T valuation. Now, with AI stocks dipping and Nvidia’s reassurances failing to calm the market, the gap between w"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xy1gkz/why_the_wheels_are_falling_off_the_ai_investment/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xy1gkz/why_the_wheels_are_falling_off_the_ai_investment/",
-      "title": "Selected Reddit communities · Why the wheels are falling off the AI investment boom....will the anthropic float be a liquidity test?",
-      "content_text": "Hey all, what do we think, will anthropic struggle to launch due to a lack of liquidity in the market? It's less about profitablity and more about less money to invest and constraint in borrowing. What do we think? submitted by /u/Humble-Mammoth-3711 to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-16T21:13:33+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hey all, what do we think, will anthropic struggle to launch due to a lack of liquidity in the market? It's less about profitablity and more about less money to invest and constraint in borrowing. What do we think? submitted by /u/Humble-Ma"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xy1dim/do_we_need_another_device_just_to_talk_to_ai/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xy1dim/do_we_need_another_device_just_to_talk_to_ai/",
-      "title": "Selected Reddit communities · Do we need another device just to talk to AI?",
-      "content_text": "OpenAI teamed up with Jony Ive to build hardware and somehow we still have no clear idea what the first device is going to be. People are guessing everything from earbuds to glasses and Kalshi literally has a necklace listed as one of the possibilities. A necklace. For AI. Maybe theres some genius idea behind it that nobody has figured out yet but I cant imagine charging another gadget every night",
-      "date_published": "2026-11-16T21:10:27+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "OpenAI teamed up with Jony Ive to build hardware and somehow we still have no clear idea what the first device is going to be. People are guessing everything from earbuds to glasses and Kalshi literally has a necklace listed as one of the p"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xy1d1i/im_using_astra_to_create_a_castle_asset_pack_for/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xy1d1i/im_using_astra_to_create_a_castle_asset_pack_for/",
-      "title": "Selected Reddit communities · I’m using Astra to create a castle asset pack for a video game - any tips on how to improve the quality of AI 3d-modelling?",
-      "content_text": "Hey, so I started that project while I still had no idea how to use AI properly or 3D modeling itself. It's supposed to be a modular castle building pack inspired by Burg Kreuzenstein for Cities: Skylines 2. I planned out the single modular pieces, the castle itself, how everything is supposed to fit together, and the design stuff. However, the modeling, texturing, and optimization are done by AI",
-      "date_published": "2026-11-16T21:09:55+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hey, so I started that project while I still had no idea how to use AI properly or 3D modeling itself. It's supposed to be a modular castle building pack inspired by Burg Kreuzenstein for Cities: Skylines 2. I planned out the single modular"
         ]
       }
     }
