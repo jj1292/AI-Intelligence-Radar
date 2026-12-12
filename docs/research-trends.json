@@ -1,35 +1,30 @@
 {
-  "start": "2026-11-28",
-  "end": "2026-12-11",
+  "start": "2026-11-29",
+  "end": "2026-12-12",
   "totals": {
-    "journal": 5,
-    "preprint": 3
+    "journal": 6,
+    "preprint": 2
   },
   "themes": [
     {
       "label": "影像与辅助诊断",
-      "journal": 2,
-      "preprint": 2,
+      "journal": 3,
+      "preprint": 1,
       "examples": [
+        {
+          "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167388/"
+        },
         {
           "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43161440/"
         },
         {
-          "title": "Evaluating speech markers for diagnostic and symptom classification in affective and psychotic disorders.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43120008/"
-        },
-        {
           "title": "Effects of large language model assistance on subspecialist accuracy and confidence in vestibular diagnosis",
           "kind": "preprint",
           "url": "https://europepmc.org/article/PPR/PPR1382942"
-        },
-        {
-          "title": "Artificial Intelligence Diagnostic System of Musculoskeletal Traumas: Exploring Image Size and Data Volume",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1389110"
         }
       ]
     },
@@ -81,13 +76,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 319,
-      "retrieved": 121,
-      "sources_ok": 8,
+      "matched": 361,
+      "retrieved": 124,
+      "sources_ok": 7,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 363,
+      "matched": 377,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
