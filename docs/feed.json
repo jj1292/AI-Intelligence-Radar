@@ -7,6 +7,126 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "title": "Google · Release v0.75.0-nightly.20261213.g2ecf9dce4",
+      "content_text": "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "date_published": "2026-12-13T01:28:47+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "title": "OpenAI · 0.177.4",
+      "content_text": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "date_published": "2026-12-12T22:01:05+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "title": "OpenAI · 0.178.0-alpha.5",
+      "content_text": "Release 0.178.0-alpha.5",
+      "date_published": "2026-12-12T20:09:29+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.178.0-alpha.5"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "title": "OpenAI · 0.178.0-alpha.4",
+      "content_text": "Release 0.178.0-alpha.4",
+      "date_published": "2026-12-12T17:37:39+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.178.0-alpha.4"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
       "title": "Google · Release v0.75.0-nightly.20261212.g2ecf9dce4",
@@ -5883,126 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "Here is my timeline Text Generation Ollama but quite have bad experience with it. LM studio which still feel half-bake at that time. Msty which easy to use like plug and play but not much I could do custom (or I just don't know at that time"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-      "title": "Anthropic · v2.1.326",
-      "content_text": "What's changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools , --disallowedTools or --tools value has an entry that doesn't look like a complete rule Added a message explaining why MCP servers stop loading when an administrator adds managed-mcp.json duri",
-      "date_published": "2026-11-16T22:11:05+00:00",
-      "authors": [
-        {
-          "name": "Anthropic"
-        }
-      ],
-      "tags": [
-        "claude-code",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Anthropic",
-        "source_name": "anthropics/claude-code releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "What's changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools , --disallowedTools or --tools va"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xy2kcw/nvidia_without_jensen_huang_what_lies_ahead_for/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xy2kcw/nvidia_without_jensen_huang_what_lies_ahead_for/",
-      "title": "Selected Reddit communities · Nvidia without Jensen Huang. What lies ahead for Asian chipmakers?",
-      "content_text": "CNBC wants you to know that \"Nvidia’s Asian chip partnerships are expected to remain intact, analysts said.\" Is that so? submitted by /u/OldEffective9726 to r/LocalLLaMA [link] [comments]",
-      "date_published": "2026-11-16T21:57:22+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "CNBC wants you to know that \"Nvidia’s Asian chip partnerships are expected to remain intact, analysts said.\" Is that so? submitted by /u/OldEffective9726 to r/LocalLLaMA [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xy25lw/whisper_base_and_an_11m_param_bert_i_distilled/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xy25lw/whisper_base_and_an_11m_param_bert_i_distilled/",
-      "title": "Selected Reddit communities · whisper base and an 11M param BERT i distilled from a 2B model, both running in the browser to caption videos",
-      "content_text": "i make Blender tutorials as shorts and got tired of uploading every render to a caption service, so i made a caption tool that runs the models in the browser instead transcription is onnx-community/whisper-base_timestamped through transformers.js. real GPUs get WebGPU in fp32, everything else gets WASM with the decoder in q8. software WebGPU adapters turned out to be slower than WASM so those get",
-      "date_published": "2026-11-16T21:40:43+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "i make Blender tutorials as shorts and got tired of uploading every render to a caption service, so i made a caption tool that runs the models in the browser instead transcription is onnx-community/whisper-base_timestamped through transform"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xy1w1g/whats_one_automation_that_would_make_your/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xy1w1g/whats_one_automation_that_would_make_your/",
-      "title": "Selected Reddit communities · What's One Automation That Would Make Your Business 10x Easier?",
-      "content_text": "What's one automation you wish you had that would make running or growing your business easier? I'll start. For me, it was finding a way to automate prospecting without sending generic cold emails. I wanted something that could find businesses with existing websites, analyze each one for issues with design, SEO, speed and mobile optimization, and turn those findings into personalized cold emails a",
-      "date_published": "2026-11-16T21:30:12+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "What's one automation you wish you had that would make running or growing your business easier? I'll start. For me, it was finding a way to automate prospecting without sending generic cold emails. I wanted something that could find busines"
         ]
       }
     }
