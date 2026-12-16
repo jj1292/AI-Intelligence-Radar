@@ -2,51 +2,36 @@
   "start": "2026-12-03",
   "end": "2026-12-16",
   "totals": {
-    "journal": 7,
-    "preprint": 2
+    "journal": 5,
+    "preprint": 0
   },
   "themes": [
     {
-      "label": "影像与辅助诊断",
-      "journal": 3,
-      "preprint": 1,
-      "examples": [
-        {
-          "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43167388/"
-        },
-        {
-          "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43161440/"
-        },
-        {
-          "title": "Artificial Intelligence Diagnostic System of Musculoskeletal Traumas: Exploring Image Size and Data Volume",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1389110"
-        }
-      ]
-    },
-    {
       "label": "临床工作流与决策支持",
       "journal": 3,
-      "preprint": 1,
+      "preprint": 0,
       "examples": [
-        {
-          "title": "Enhancing academic peer review through AI-human hybrid workflows.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43145097/"
-        },
         {
           "title": "Patient interaction with AI based decision support systems in transplant care: Implications for relational design.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43161343/"
         },
         {
-          "title": "Artificial intelligence knowledge, readiness, and clinical use among lung transplant clinicians: A pre post educational intervention study",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1392502"
+          "title": "Enhancing academic peer review through AI-human hybrid workflows.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43145097/"
+        }
+      ]
+    },
+    {
+      "label": "影像与辅助诊断",
+      "journal": 1,
+      "preprint": 0,
+      "examples": [
+        {
+          "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43180389/"
         }
       ]
     },
@@ -64,20 +49,19 @@
     }
   ],
   "available": [
-    "journal",
-    "preprint"
+    "journal"
   ],
   "coverage": {
     "journal": {
-      "matched": 185,
-      "retrieved": 92,
-      "sources_ok": 8,
+      "matched": 98,
+      "retrieved": 48,
+      "sources_ok": 5,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 271,
-      "retrieved": 60,
-      "sources_ok": 2,
+      "matched": 0,
+      "retrieved": 0,
+      "sources_ok": 0,
       "sources_total": 2
     }
   }
