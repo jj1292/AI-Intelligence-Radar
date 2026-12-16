@@ -7,6 +7,66 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "title": "Anthropic · v2.1.350",
+      "content_text": "What's changed Bug fixes and reliability improvements",
+      "date_published": "2026-12-16T19:45:09+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Bug fixes and reliability improvements"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "title": "Anthropic · v2.1.349",
+      "content_text": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt",
+      "date_published": "2026-12-16T18:15:07+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
       "title": "OpenAI · 0.180.0-alpha.2",
@@ -5943,66 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "submitted by /u/iceCupa to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/MachineLearning/comments/1xye5j2/cvpr_presubmission_review_d/",
-      "url": "https://www.reddit.com/r/MachineLearning/comments/1xye5j2/cvpr_presubmission_review_d/",
-      "title": "Selected Reddit communities · CVPR Pre-submission Review [D]",
-      "content_text": "So what was your pre-submission review from Claude or ChatGPT? For me it’s always \"Boarderline\" with limited novelty. No matter how many time I fix the issues reported by AI. submitted by /u/Prior_Brilliant_9962 to r/MachineLearning [link] [comments]",
-      "date_published": "2026-11-17T07:25:00+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "So what was your pre-submission review from Claude or ChatGPT? For me it’s always \"Boarderline\" with limited novelty. No matter how many time I fix the issues reported by AI. submitted by /u/Prior_Brilliant_9962 to r/MachineLearning [link] "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xydz2q/i_fell_for_the_trap_anyone_else/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xydz2q/i_fell_for_the_trap_anyone_else/",
-      "title": "Selected Reddit communities · I fell for the trap - anyone else?",
-      "content_text": "With so many free resets the recent months I just forgot to ever think about my /usage now I'm out of tokens for the next 5 days 👀 99% used - and big projects still pending to see the light 😢 submitted by /u/pestivator to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-17T07:13:53+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "With so many free resets the recent months I just forgot to ever think about my /usage now I'm out of tokens for the next 5 days 👀 99% used - and big projects still pending to see the light 😢 submitted by /u/pestivator to r/OpenAI [link] [c"
         ]
       }
     }
