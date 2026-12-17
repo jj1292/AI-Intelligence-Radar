@@ -7,6 +7,66 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "title": "OpenAI · rust-v0.179.0-alpha.5.2",
+      "content_text": "Release 0.179.0-alpha.5.2",
+      "date_published": "2026-12-17T18:18:34+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.179.0-alpha.5.2"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "title": "OpenAI · rust-v0.180.0-alpha.3",
+      "content_text": "Release 0.180.0-alpha.3",
+      "date_published": "2026-12-17T17:53:51+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.3"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
       "title": "OpenAI · 0.179.0-alpha.5.1",
@@ -5943,66 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "Has anyone experienced this issue? I have tried to solve this opening a ticket and I only get the reply from a guy who copy pastes the same slop after showing them verified papers that prove we are an operating business. It is not our compa"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/MachineLearning/comments/1xyf1tq/iclr_2027_pcs_ran_an_ai_detector_on_reviews_peer/",
-      "url": "https://www.reddit.com/r/MachineLearning/comments/1xyf1tq/iclr_2027_pcs_ran_an_ai_detector_on_reviews_peer/",
-      "title": "Selected Reddit communities · ICLR 2027: PCs ran an AI detector on reviews, peer review is cooked [D]",
-      "content_text": "The PCs ran AI detectors on the reviews and left this comment on undisclosed AI usage in reviews: AI use in this review An AI-text detector assesses this review as likely AI-generated, yet its AI-use documentation field does not mention how AI was used. It is therefore possible that the review contains no human input. We ask the reviewer to update that field with an exclusively human-written asses",
-      "date_published": "2026-11-17T08:22:41+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "The PCs ran AI detectors on the reviews and left this comment on undisclosed AI usage in reviews: AI use in this review An AI-text detector assesses this review as likely AI-generated, yet its AI-use documentation field does not mention how"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xyf1lb/openai_keeps_a_deleted_chatgpt_chat_for_up_to_30/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xyf1lb/openai_keeps_a_deleted_chatgpt_chat_for_up_to_30/",
-      "title": "Selected Reddit communities · OpenAI keeps a deleted ChatGPT chat for up to 30 days, and its help page says you still can't get it back, not even through support",
-      "content_text": "misclicked delete on the wrong chat during a cleanup? openai's page on deleting chats is pretty direct about what happens next: deleting is permanent. the chat leaves your account view right away openai schedules it for permanent deletion from its systems within 30 days \"You cannot restore a deleted chat in ChatGPT or through OpenAI Support.\" delete all chats can't be undone either, and it covers",
-      "date_published": "2026-11-17T08:22:12+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "misclicked delete on the wrong chat during a cleanup? openai's page on deleting chats is pretty direct about what happens next: deleting is permanent. the chat leaves your account view right away openai schedules it for permanent deletion f"
         ]
       }
     }
