@@ -7,6 +7,96 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "title": "OpenAI · 0.179.0-alpha.5.1",
+      "content_text": "Release 0.179.0-alpha.5.1",
+      "date_published": "2026-12-17T02:10:05+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.179.0-alpha.5.1"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
+      "title": "Google · Release v0.76.0-nightly.20261217.g34a994f4e",
+      "content_text": "What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in #30870 fix(core,cli): add directory content signatures and filter CLI-managed fil",
+      "date_published": "2026-12-17T01:16:32+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclose"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "title": "Anthropic · v2.1.351",
+      "content_text": "What's changed Bug fixes and reliability improvements",
+      "date_published": "2026-12-16T23:15:14+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Bug fixes and reliability improvements"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "title": "Anthropic · v2.1.350",
@@ -5913,96 +6003,6 @@
         "confidence": 0.65,
         "evidence": [
           "misclicked delete on the wrong chat during a cleanup? openai's page on deleting chats is pretty direct about what happens next: deleting is permanent. the chat leaves your account view right away openai schedules it for permanent deletion f"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xyeqq1/california_sues_openai_saying_it_lost_control_of/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xyeqq1/california_sues_openai_saying_it_lost_control_of/",
-      "title": "Selected Reddit communities · California sues OpenAI, saying it lost control of its AI agents more than 80 times",
-      "content_text": "I wonder where this will go in the current political climate submitted by /u/mawcopolow to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-17T08:02:32+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "I wonder where this will go in the current political climate submitted by /u/mawcopolow to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xyek6h/how_often_do_you_guys_update_models_and_when/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xyek6h/how_often_do_you_guys_update_models_and_when/",
-      "title": "Selected Reddit communities · How often do you guys update models and when?",
-      "content_text": "Saw a post here about an update to a model last night. And been wondering how often y'all update the models and when do you decide to. P.S. I know there's \"-hf\", but my internet speed ain't fast and when I'm downloading a model, everyone's connection drops at my home. Edit: By updating I meant redownloading the gguf file. Models of same version gets updates, like Gemma 4 E2B got updated to fix som",
-      "date_published": "2026-11-17T07:51:14+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Saw a post here about an update to a model last night. And been wondering how often y'all update the models and when do you decide to. P.S. I know there's \"-hf\", but my internet speed ain't fast and when I'm downloading a model, everyone's "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xyee33/google_confirms_an_era_of_autonomous_attacks_has/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xyee33/google_confirms_an_era_of_autonomous_attacks_has/",
-      "title": "Selected Reddit communities · Google confirms an \"era of autonomous attacks has arrived\" as 178 companies including banks, airlines and more are hit",
-      "content_text": "submitted by /u/iceCupa to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-17T07:40:09+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "submitted by /u/iceCupa to r/OpenAI [link] [comments]"
         ]
       }
     }

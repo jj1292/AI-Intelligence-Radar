@@ -6,7 +6,43 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 19:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:10:05 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI · 0.179.0-alpha.5.1</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1</guid>
+      <pubDate>Thu, 17 Dec 2026 02:10:05 +0000</pubDate>
+      <description>Release 0.179.0-alpha.5.1</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Google · Release v0.76.0-nightly.20261217.g34a994f4e</title>
+      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e</link>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e</guid>
+      <pubDate>Thu, 17 Dec 2026 01:16:32 +0000</pubDate>
+      <description>What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in #30870 fix(core,cli): add directory content signatures and filter CLI-managed fil</description>
+      <category>gemini</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
+    <item>
+      <title>Anthropic · v2.1.351</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.351</link>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.351</guid>
+      <pubDate>Wed, 16 Dec 2026 23:15:14 +0000</pubDate>
+      <description>What's changed Bug fixes and reliability improvements</description>
+      <category>claude-code</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
     <item>
       <title>Anthropic · v2.1.350</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.350</link>
@@ -2365,42 +2401,6 @@
       <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xyf1lb/openai_keeps_a_deleted_chatgpt_chat_for_up_to_30/</guid>
       <pubDate>Tue, 17 Nov 2026 08:22:12 +0000</pubDate>
       <description>misclicked delete on the wrong chat during a cleanup? openai's page on deleting chats is pretty direct about what happens next: deleting is permanent. the chat leaves your account view right away openai schedules it for permanent deletion from its systems within 30 days "You cannot restore a deleted chat in ChatGPT or through OpenAI Support." delete all chats can't be undone either, and it covers</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · California sues OpenAI, saying it lost control of its AI agents more than 80 times</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xyeqq1/california_sues_openai_saying_it_lost_control_of/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xyeqq1/california_sues_openai_saying_it_lost_control_of/</guid>
-      <pubDate>Tue, 17 Nov 2026 08:02:32 +0000</pubDate>
-      <description>I wonder where this will go in the current political climate submitted by /u/mawcopolow to r/OpenAI [link] [comments]</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · How often do you guys update models and when?</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1xyek6h/how_often_do_you_guys_update_models_and_when/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/LocalLLaMA/comments/1xyek6h/how_often_do_you_guys_update_models_and_when/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:51:14 +0000</pubDate>
-      <description>Saw a post here about an update to a model last night. And been wondering how often y'all update the models and when do you decide to. P.S. I know there's "-hf", but my internet speed ain't fast and when I'm downloading a model, everyone's connection drops at my home. Edit: By updating I meant redownloading the gguf file. Models of same version gets updates, like Gemma 4 E2B got updated to fix som</description>
-      <category>community-feedback</category>
-      <category>use-cases</category>
-      <category>emerging-signals</category>
-      <category>T3</category>
-      <category>reddit</category>
-    </item>
-    <item>
-      <title>Selected Reddit communities · Google confirms an "era of autonomous attacks has arrived" as 178 companies including banks, airlines and more are hit</title>
-      <link>https://www.reddit.com/r/OpenAI/comments/1xyee33/google_confirms_an_era_of_autonomous_attacks_has/</link>
-      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1xyee33/google_confirms_an_era_of_autonomous_attacks_has/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:40:09 +0000</pubDate>
-      <description>submitted by /u/iceCupa to r/OpenAI [link] [comments]</description>
       <category>community-feedback</category>
       <category>use-cases</category>
       <category>emerging-signals</category>
