@@ -7,11 +7,221 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "title": "OpenAI · 0.180.0-alpha.5",
+      "content_text": "Release 0.180.0-alpha.5",
+      "date_published": "2026-12-18T04:24:19+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.5"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "title": "OpenAI · 0.180.0-alpha.4",
+      "content_text": "Release 0.180.0-alpha.4",
+      "date_published": "2026-12-18T04:12:45+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.4"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
+      "title": "Google · Release v0.76.0-nightly.20261218.gd2cc59adf",
+      "content_text": "What's Changed fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in #30835 fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in #30893 fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in #30894 fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in #30909",
+      "date_published": "2026-12-18T01:11:33+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in #30835 fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in #30893 fix(core): honor settings."
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "title": "OpenAI · 0.179.0",
+      "content_text": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( #67780 , #67667 ) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. ( #68016 , #68029 ) Open files and reveal them in your",
+      "date_published": "2026-12-17T22:54:28+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( #67780 , #67667 ) Pin C"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "title": "OpenAI · 0.180.0-alpha.3",
+      "content_text": "Release 0.180.0-alpha.3",
+      "date_published": "2026-12-17T21:45:47+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.3"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
+      "title": "Google · Release v0.75.0-preview.1",
+      "content_text": "What's Changed fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in #30907 Full Changelog : v0.75.0-preview.0...v0.75.0-preview.1",
+      "date_published": "2026-12-17T20:53:56+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 2,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in #30907 Full Changelog : v0.75.0-preview.0...v0.75.0-preview."
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "title": "Google · Release v0.74.1",
+      "content_text": "What's Changed fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in #30908 Full Changelog : v0.74.0...v0.74.1",
+      "date_published": "2026-12-17T20:49:21+00:00",
+      "authors": [
+        {
+          "name": "Google"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Google",
+        "source_name": "google-gemini/gemini-cli releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's Changed fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in #30908 Full Changelog : v0.74.0...v0.74.1"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
-      "title": "OpenAI · rust-v0.179.0-alpha.5.2",
+      "title": "OpenAI · 0.179.0-alpha.5.2",
       "content_text": "Release 0.179.0-alpha.5.2",
-      "date_published": "2026-12-17T18:18:34+00:00",
+      "date_published": "2026-12-17T19:47:51+00:00",
       "authors": [
         {
           "name": "OpenAI"
@@ -37,32 +247,32 @@
       }
     },
     {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "title": "OpenAI · rust-v0.180.0-alpha.3",
-      "content_text": "Release 0.180.0-alpha.3",
-      "date_published": "2026-12-17T17:53:51+00:00",
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "title": "Anthropic · v2.1.352",
+      "content_text": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can m",
+      "date_published": "2026-12-17T18:35:15+00:00",
       "authors": [
         {
-          "name": "OpenAI"
+          "name": "Anthropic"
         }
       ],
       "tags": [
-        "codex",
+        "claude-code",
         "coding-agents",
         "developer-tools",
         "T1",
         "github"
       ],
       "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
         "source_tier": 1,
         "platform": "github",
-        "impact_score": 1,
+        "impact_score": 3,
         "confidence": 0.98,
         "evidence": [
-          "Release 0.180.0-alpha.3"
+          "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for den"
         ]
       }
     },
@@ -5793,216 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.170.0-alpha.4.2"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
-      "title": "Anthropic · v2.1.327",
-      "content_text": "What's changed Added a confirmation before /install-github-app changes a repository Added claude mcp add-json - to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session Added a line when a resumed session's earlier messages can't be loaded Added a list in /status of broken agent, skill, command and output style files, keybinding erro",
-      "date_published": "2026-11-17T23:17:45+00:00",
-      "authors": [
-        {
-          "name": "Anthropic"
-        }
-      ],
-      "tags": [
-        "claude-code",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Anthropic",
-        "source_name": "anthropics/claude-code releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "What's changed Added a confirmation before /install-github-app changes a repository Added claude mcp add-json - to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session Added "
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
-      "title": "OpenAI · 0.169.1",
-      "content_text": "Chores No verified release highlights available. Changelog Full Changelog: rust-v0.169.0...rust-v0.169.1",
-      "date_published": "2026-11-17T22:22:49+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "Chores No verified release highlights available. Changelog Full Changelog: rust-v0.169.0...rust-v0.169.1"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.12",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.12",
-      "title": "OpenAI · 0.171.0-alpha.12",
-      "content_text": "Release 0.171.0-alpha.12",
-      "date_published": "2026-11-17T14:32:14+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.171.0-alpha.12"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xyf7ys/curated_list_of_resources_theory_and_code_for/",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xyf7ys/curated_list_of_resources_theory_and_code_for/",
-      "title": "Selected Reddit communities · Curated list of resources: Theory and Code for learning Distributed Training of LLMs for beginners",
-      "content_text": "[Must Read: Beginners] What I did read, in order, for learning the basics of Distributed Training for LLMs From Scratch: Building a distributed training framework from first principles by Umar Jamil on YT Horovod: Fast and Easy Distributed Deep Learning in TensorFlow PyTorch Distributed: Experiences on Accelerating Data Parallel Training Large Scale Distributed Deep Networks ZeRO: Memory Optimizat",
-      "date_published": "2026-11-17T08:33:26+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "[Must Read: Beginners] What I did read, in order, for learning the basics of Distributed Training for LLMs From Scratch: Building a distributed training framework from first principles by Umar Jamil on YT Horovod: Fast and Easy Distributed "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/MachineLearning/comments/1xyf6pr/curated_list_of_resources_theory_and_code_for/",
-      "url": "https://www.reddit.com/r/MachineLearning/comments/1xyf6pr/curated_list_of_resources_theory_and_code_for/",
-      "title": "Selected Reddit communities · Curated list of resources: Theory and Code for learning Distributed Training for beginners [P]",
-      "content_text": "[Must Read: Beginners] What I did read, in order, for learning the basics of Distributed Training for LLMs From Scratch: Building a distributed training framework from first principles by Umar Jamil on YT Horovod: Fast and Easy Distributed Deep Learning in TensorFlow PyTorch Distributed: Experiences on Accelerating Data Parallel Training Large Scale Distributed Deep Networks ZeRO: Memory Optimizat",
-      "date_published": "2026-11-17T08:31:17+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "[Must Read: Beginners] What I did read, in order, for learning the basics of Distributed Training for LLMs From Scratch: Building a distributed training framework from first principles by Umar Jamil on YT Horovod: Fast and Easy Distributed "
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xyf3fh/openai_survey/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xyf3fh/openai_survey/",
-      "title": "Selected Reddit communities · OpenAI survey",
-      "content_text": "Hi! If you have a few minutes to answer this survey to vouch for OpenAI , it would be a really big help for my academic assessment. 🖇️ Survey Li nk Thank you! submitted by /u/juuwuwi to r/OpenAI [link] [comments]",
-      "date_published": "2026-11-17T08:25:33+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Hi! If you have a few minutes to answer this survey to vouch for OpenAI , it would be a really big help for my academic assessment. 🖇️ Survey Li nk Thank you! submitted by /u/juuwuwi to r/OpenAI [link] [comments]"
-        ]
-      }
-    },
-    {
-      "id": "https://www.reddit.com/r/OpenAI/comments/1xyf3cz/chatgpt_business_charging_vat_to_our_company_we/",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1xyf3cz/chatgpt_business_charging_vat_to_our_company_we/",
-      "title": "Selected Reddit communities · CHAT-GPT Business charging VAT to our company (we are a certified VIES business)",
-      "content_text": "Has anyone experienced this issue? I have tried to solve this opening a ticket and I only get the reply from a guy who copy pastes the same slop after showing them verified papers that prove we are an operating business. It is not our company's fault that their database fails to accept a valid VAT number. We were thinking of scaling up our business with OAI, but overcharging us 21% for our contrac",
-      "date_published": "2026-11-17T08:25:26+00:00",
-      "authors": [
-        {
-          "name": "Community"
-        }
-      ],
-      "tags": [
-        "community-feedback",
-        "use-cases",
-        "emerging-signals",
-        "T3",
-        "reddit"
-      ],
-      "_radar": {
-        "company": "Community",
-        "source_name": "Selected Reddit communities",
-        "source_tier": 3,
-        "platform": "reddit",
-        "impact_score": 2,
-        "confidence": 0.65,
-        "evidence": [
-          "Has anyone experienced this issue? I have tried to solve this opening a ticket and I only get the reply from a guy who copy pastes the same slop after showing them verified papers that prove we are an operating business. It is not our compa"
         ]
       }
     }
