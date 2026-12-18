@@ -7,6 +7,96 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "title": "OpenAI · rust-v0.180.0-alpha.8",
+      "content_text": "Release 0.180.0-alpha.8",
+      "date_published": "2026-12-18T17:57:32+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.8"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "title": "OpenAI · 0.180.0-alpha.7",
+      "content_text": "Release 0.180.0-alpha.7",
+      "date_published": "2026-12-18T17:40:55+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.7"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+      "title": "OpenAI · rust-v0.180.0-alpha.6",
+      "content_text": "Release 0.180.0-alpha.6",
+      "date_published": "2026-12-18T11:00:59+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.6"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
       "title": "OpenAI · 0.180.0-alpha.5",
@@ -5913,96 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.172.0-alpha.1"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13",
-      "title": "OpenAI · 0.171.0-alpha.13",
-      "content_text": "Release 0.171.0-alpha.13",
-      "date_published": "2026-11-18T05:52:48+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.171.0-alpha.13"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
-      "title": "OpenAI · 0.170.0",
-      "content_text": "New Features Added WebRTC negotiation for realtime voice calls in the TUI. ( #61172 ) Added automatically refreshed authentication headers for OpenTelemetry HTTP exporters. ( #61028 ) Added experimental support for using identically named MCP servers across environments. ( #60905 ) Bug Fixes Oversized WebSocket requests now fall back to HTTP without unnecessary retries. ( #60840 , #60841 ) Fixed M",
-      "date_published": "2026-11-18T03:45:39+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "New Features Added WebRTC negotiation for realtime voice calls in the TUI. ( #61172 ) Added automatically refreshed authentication headers for OpenTelemetry HTTP exporters. ( #61028 ) Added experimental support for using identically named M"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.2",
-      "title": "OpenAI · 0.170.0-alpha.4.2",
-      "content_text": "Release 0.170.0-alpha.4.2",
-      "date_published": "2026-11-18T02:02:46+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.170.0-alpha.4.2"
         ]
       }
     }
