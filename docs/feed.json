@@ -7,11 +7,41 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+      "title": "OpenAI · rust-v0.180.0-alpha.9",
+      "content_text": "Release 0.180.0-alpha.9",
+      "date_published": "2026-12-18T22:34:06+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.9"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-      "title": "OpenAI · rust-v0.180.0-alpha.8",
+      "title": "OpenAI · 0.180.0-alpha.8",
       "content_text": "Release 0.180.0-alpha.8",
-      "date_published": "2026-12-18T17:57:32+00:00",
+      "date_published": "2026-12-18T22:23:08+00:00",
       "authors": [
         {
           "name": "OpenAI"
@@ -33,6 +63,36 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.180.0-alpha.8"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "title": "Anthropic · v2.1.353",
+      "content_text": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, o",
+      "date_published": "2026-12-18T20:34:55+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or com"
         ]
       }
     },
@@ -5943,66 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "What's changed Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it Added \"onFailure\": \"bloc"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0-preview.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0-preview.0",
-      "title": "Google · Release v0.70.0-preview.0",
-      "content_text": "What's Changed Changelog for v0.69.0-preview.0 by @gemini-cli-robot in #30222 Changelog for v0.68.0 by @gemini-cli-robot in #30224 chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in #30223 test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog by @luisfelipe-alt in #30221 fix(cli): preserve Unicode prompts and strip ANSI fragments i",
-      "date_published": "2026-11-19T00:09:03+00:00",
-      "authors": [
-        {
-          "name": "Google"
-        }
-      ],
-      "tags": [
-        "gemini",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Google",
-        "source_name": "google-gemini/gemini-cli releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 2,
-        "confidence": 0.98,
-        "evidence": [
-          "What's Changed Changelog for v0.69.0-preview.0 by @gemini-cli-robot in #30222 Changelog for v0.68.0 by @gemini-cli-robot in #30224 chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in #30223 test(cli): "
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1",
-      "title": "OpenAI · 0.172.0-alpha.1",
-      "content_text": "Release 0.172.0-alpha.1",
-      "date_published": "2026-11-18T18:01:02+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.172.0-alpha.1"
         ]
       }
     }
