@@ -7,6 +7,36 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
+      "title": "OpenAI · rust-v0.180.0-alpha.11",
+      "content_text": "Release 0.180.0-alpha.11",
+      "date_published": "2026-12-20T16:39:37+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.180.0-alpha.11"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
       "title": "OpenAI · rust-v0.180.0-alpha.10",
@@ -5973,36 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.172.0-alpha.2"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0",
-      "title": "Google · Release v0.69.0",
-      "content_text": "What's Changed fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in #30136 feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in #30135 fix(core): prevent GCLI_EXPAND_TARGET env collision in expandEnvVars by @villahernandez-coder in #30138 chore(release): bump version to 0.69.0-nightly.20261104.g89e9d25d6 by",
-      "date_published": "2026-11-19T01:45:47+00:00",
-      "authors": [
-        {
-          "name": "Google"
-        }
-      ],
-      "tags": [
-        "gemini",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Google",
-        "source_name": "google-gemini/gemini-cli releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "What's Changed fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in #30136 feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in #30135 fix(core): pr"
         ]
       }
     }
