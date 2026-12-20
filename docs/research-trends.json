@@ -1,15 +1,15 @@
 {
-  "start": "2026-12-06",
-  "end": "2026-12-19",
+  "start": "2026-12-07",
+  "end": "2026-12-20",
   "totals": {
-    "journal": 8,
-    "preprint": 1
+    "journal": 7,
+    "preprint": 0
   },
   "themes": [
     {
       "label": "影像与辅助诊断",
       "journal": 4,
-      "preprint": 1,
+      "preprint": 0,
       "examples": [
         {
           "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
@@ -20,17 +20,12 @@
           "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43161440/"
-        },
-        {
-          "title": "Artificial Intelligence Diagnostic System of Musculoskeletal Traumas: Exploring Image Size and Data Volume",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1389110"
         }
       ]
     },
     {
       "label": "临床工作流与决策支持",
-      "journal": 3,
+      "journal": 2,
       "preprint": 0,
       "examples": [
         {
@@ -39,9 +34,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43161343/"
         },
         {
-          "title": "Enhancing academic peer review through AI-human hybrid workflows.",
+          "title": "Clinician-Reported Major Errors during Deployment of an Ambient AI Scribe in Norwegian Outpatient Care: A Case Study.",
           "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43145097/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184028/"
         }
       ]
     },
@@ -64,13 +59,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 203,
-      "retrieved": 94,
+      "matched": 214,
+      "retrieved": 92,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 344,
+      "matched": 355,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
