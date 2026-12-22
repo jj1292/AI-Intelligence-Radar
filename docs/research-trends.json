@@ -1,15 +1,15 @@
 {
-  "start": "2026-12-08",
-  "end": "2026-12-21",
+  "start": "2026-12-09",
+  "end": "2026-12-22",
   "totals": {
     "journal": 7,
-    "preprint": 1
+    "preprint": 2
   },
   "themes": [
     {
       "label": "影像与辅助诊断",
       "journal": 4,
-      "preprint": 1,
+      "preprint": 0,
       "examples": [
         {
           "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
@@ -20,18 +20,13 @@
           "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43161440/"
-        },
-        {
-          "title": "Artificial Intelligence Diagnostic System of Musculoskeletal Traumas: Exploring Image Size and Data Volume",
-          "kind": "preprint",
-          "url": "https://europepmc.org/article/PPR/PPR1389110"
         }
       ]
     },
     {
       "label": "临床工作流与决策支持",
       "journal": 2,
-      "preprint": 0,
+      "preprint": 1,
       "examples": [
         {
           "title": "Patient interaction with AI based decision support systems in transplant care: Implications for relational design.",
@@ -42,6 +37,11 @@
           "title": "Clinician-Reported Major Errors during Deployment of an Ambient AI Scribe in Norwegian Outpatient Care: A Case Study.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43184028/"
+        },
+        {
+          "title": "Integrating Multi-Modal Data with Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) for Clinical Decision Support",
+          "kind": "preprint",
+          "url": "https://europepmc.org/article/PPR/PPR1395826"
         }
       ]
     },
@@ -56,6 +56,18 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43173265/"
         }
       ]
+    },
+    {
+      "label": "公共健康与医疗服务",
+      "journal": 0,
+      "preprint": 1,
+      "examples": [
+        {
+          "title": "A Method for Analyzing Public Centers for Medicare & Medicaid Services Deficiency Narratives with Natural Language Processing",
+          "kind": "preprint",
+          "url": "https://europepmc.org/article/PPR/PPR1397057"
+        }
+      ]
     }
   ],
   "available": [
@@ -64,13 +76,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 197,
-      "retrieved": 90,
+      "matched": 182,
+      "retrieved": 88,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 333,
+      "matched": 292,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
