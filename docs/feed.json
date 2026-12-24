@@ -7,11 +7,161 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "title": "Anthropic · v2.1.358",
+      "content_text": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+      "date_published": "2026-12-24T03:55:01+00:00",
+      "authors": [
+        {
+          "name": "Anthropic"
+        }
+      ],
+      "tags": [
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "Anthropic",
+        "source_name": "anthropics/claude-code releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 3,
+        "confidence": 0.98,
+        "evidence": [
+          "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+      "title": "OpenAI · 0.181.0-alpha.15",
+      "content_text": "Release 0.181.0-alpha.15",
+      "date_published": "2026-12-24T03:38:00+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.15"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "title": "OpenAI · 0.181.0-alpha.14",
+      "content_text": "Release 0.181.0-alpha.14",
+      "date_published": "2026-12-24T01:44:05+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.14"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+      "title": "OpenAI · 0.181.0-alpha.13",
+      "content_text": "Release 0.181.0-alpha.13",
+      "date_published": "2026-12-23T23:48:49+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.13"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+      "title": "OpenAI · 0.181.0-alpha.12",
+      "content_text": "Release 0.181.0-alpha.12",
+      "date_published": "2026-12-23T21:22:12+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.12"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
       "title": "OpenAI · 0.181.0-alpha.11",
       "content_text": "Release 0.181.0-alpha.11",
-      "date_published": "2026-12-23T19:34:58+00:00",
+      "date_published": "2026-12-23T19:37:49+00:00",
       "authors": [
         {
           "name": "OpenAI"
@@ -5853,156 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "Release 0.173.0-alpha.4.1"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
-      "title": "Google · Release v0.73.0-nightly.20261201.g60f8082b1",
-      "content_text": "Full Changelog : v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
-      "date_published": "2026-12-01T01:36:53+00:00",
-      "authors": [
-        {
-          "name": "Google"
-        }
-      ],
-      "tags": [
-        "gemini",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Google",
-        "source_name": "google-gemini/gemini-cli releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Full Changelog : v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
-      "title": "OpenAI · 0.174.0-alpha.11",
-      "content_text": "Release 0.174.0-alpha.11",
-      "date_published": "2026-12-01T01:27:01+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.174.0-alpha.11"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
-      "title": "OpenAI · 0.174.0-alpha.10",
-      "content_text": "Release 0.174.0-alpha.10",
-      "date_published": "2026-11-30T23:07:37+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.174.0-alpha.10"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "title": "Anthropic · v2.1.333",
-      "content_text": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a",
-      "date_published": "2026-11-30T22:30:49+00:00",
-      "authors": [
-        {
-          "name": "Anthropic"
-        }
-      ],
-      "tags": [
-        "claude-code",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Anthropic",
-        "source_name": "anthropics/claude-code releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway:"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
-      "title": "Google · Release v0.73.0-nightly.20261130.g60f8082b1",
-      "content_text": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 fix(core): inspect shell",
-      "date_published": "2026-11-30T19:19:53+00:00",
-      "authors": [
-        {
-          "name": "Google"
-        }
-      ],
-      "tags": [
-        "gemini",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Google",
-        "source_name": "google-gemini/gemini-cli releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefre"
         ]
       }
     }
