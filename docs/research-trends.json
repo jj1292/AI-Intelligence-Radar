@@ -1,8 +1,8 @@
 {
-  "start": "2026-12-10",
-  "end": "2026-12-23",
+  "start": "2026-12-11",
+  "end": "2026-12-24",
   "totals": {
-    "journal": 7,
+    "journal": 8,
     "preprint": 1
   },
   "themes": [
@@ -12,14 +12,14 @@
       "preprint": 0,
       "examples": [
         {
-          "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43167388/"
-        },
-        {
           "title": "Clinically-grounded agentic AI for lung cancer care.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43193554/"
+        },
+        {
+          "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43180389/"
         }
       ]
     },
@@ -56,6 +56,18 @@
           "url": "https://europepmc.org/article/PPR/PPR1400042"
         }
       ]
+    },
+    {
+      "label": "药物研发与精准治疗",
+      "journal": 1,
+      "preprint": 0,
+      "examples": [
+        {
+          "title": "AI and the Human Experience of Clinical Trials.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231127/"
+        }
+      ]
     }
   ],
   "available": [
@@ -64,13 +76,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 173,
-      "retrieved": 88,
+      "matched": 158,
+      "retrieved": 89,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 370,
+      "matched": 353,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
