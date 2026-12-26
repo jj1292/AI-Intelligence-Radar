@@ -7,6 +7,36 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "title": "OpenAI · 0.181.0-alpha.23",
+      "content_text": "Release 0.181.0-alpha.23",
+      "date_published": "2026-12-26T11:32:45+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.23"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
       "title": "OpenAI · 0.181.0-alpha.22",
@@ -5973,36 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "What's Changed fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in #30493 fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in #30568 New Contributors @azarmajd made their firs"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "title": "Anthropic · v2.1.334",
-      "content_text": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its",
-      "date_published": "2026-12-01T22:12:28+00:00",
-      "authors": [
-        {
-          "name": "Anthropic"
-        }
-      ],
-      "tags": [
-        "claude-code",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "Anthropic",
-        "source_name": "anthropics/claude-code releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 3,
-        "confidence": 0.98,
-        "evidence": [
-          "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Aut"
         ]
       }
     }

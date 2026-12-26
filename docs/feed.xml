@@ -6,7 +6,19 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 04:38:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:32:45 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI · 0.181.0-alpha.23</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23</guid>
+      <pubDate>Sat, 26 Dec 2026 11:32:45 +0000</pubDate>
+      <description>Release 0.181.0-alpha.23</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
     <item>
       <title>OpenAI · 0.181.0-alpha.22</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22</link>
@@ -2390,18 +2402,6 @@
       <pubDate>Wed, 02 Dec 2026 01:28:24 +0000</pubDate>
       <description>What's Changed fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in #30493 fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in #30568 New Contributors @azarmajd made their first contribution in #30493 Full Changelog : v0.73.0-nightly.20261201.g60f8082b1...v0.73.0-nightly.20261202.ge98c23e8a</description>
       <category>gemini</category>
-      <category>coding-agents</category>
-      <category>developer-tools</category>
-      <category>T1</category>
-      <category>github</category>
-    </item>
-    <item>
-      <title>Anthropic · v2.1.334</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.334</link>
-      <guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.334</guid>
-      <pubDate>Tue, 01 Dec 2026 22:12:28 +0000</pubDate>
-      <description>What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its</description>
-      <category>claude-code</category>
       <category>coding-agents</category>
       <category>developer-tools</category>
       <category>T1</category>
