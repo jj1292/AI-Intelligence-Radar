@@ -1,25 +1,25 @@
 {
-  "start": "2026-12-12",
-  "end": "2026-12-25",
+  "start": "2026-12-13",
+  "end": "2026-12-26",
   "totals": {
-    "journal": 7,
+    "journal": 6,
     "preprint": 1
   },
   "themes": [
     {
       "label": "影像与辅助诊断",
-      "journal": 4,
+      "journal": 3,
       "preprint": 0,
       "examples": [
-        {
-          "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43180389/"
-        },
         {
           "title": "Clinically-grounded agentic AI for lung cancer care.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43193554/"
+        },
+        {
+          "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231125/"
         }
       ]
     },
@@ -71,13 +71,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 144,
-      "retrieved": 84,
+      "matched": 141,
+      "retrieved": 81,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 372,
+      "matched": 393,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
