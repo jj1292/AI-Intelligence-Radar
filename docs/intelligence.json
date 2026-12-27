@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:47:24.316300+00:00",
+  "updated_at": "2026-12-27T02:32:59.016033+00:00",
   "categories": {
     "agent": "个人 Agent",
     "industry": "AI 公司与创业团队",
@@ -10,20 +10,23 @@
   },
   "live": [
     {
-      "id": "d739f2ad2b05af0a",
-      "title": "王兴为什么把小美放在美团主App之外",
+      "id": "488912d6ae57deec",
+      "title": "中国AI背后的金主们",
       "category": "industry",
       "region": "中国",
-      "published_at": "2026-12-25T11:24:00+00:00",
+      "published_at": "2026-12-26T08:51:00+00:00",
       "sources": [
         {
           "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnTTJtZ1NJUWo3RmFXRk1kd2RRQndpMkNJMXlseUFfa1lkd1N2R19TV2VzTDVkbWNNNWtBQV9XNXdZWUR2LVR6d0ZYOWVWZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMLU4xeXU3QzlMWVRsMERDNDlUUFRXSlFhVUZvUFZ5RHpfOThVbWVnYnlRZmNFVF96cEJQUlZqc05CMmFzYjUyamxEU2dEQQ?oc=5",
           "kind": "news"
         }
       ],
-      "morning": null,
-      "event_id": "d739f2ad2b05af0a"
+      "morning": {
+        "date": "2026-12-27",
+        "id": "488912d6ae57deec"
+      },
+      "event_id": "488912d6ae57deec"
     },
     {
       "id": "5b619dde88af67ae",
@@ -54,7 +57,10 @@
           "kind": "news"
         }
       ],
-      "morning": null,
+      "morning": {
+        "date": "2026-12-27",
+        "id": "a5f09acfff8f5123"
+      },
       "event_id": "a5f09acfff8f5123"
     },
     {
@@ -70,7 +76,10 @@
           "kind": "news"
         }
       ],
-      "morning": null,
+      "morning": {
+        "date": "2026-12-27",
+        "id": "29d55464e55c626e"
+      },
       "event_id": "29d55464e55c626e"
     },
     {
@@ -118,40 +127,15 @@
           "kind": "news"
         }
       ],
-      "morning": null,
+      "morning": {
+        "date": "2026-12-27",
+        "id": "8485a9a203e182b3"
+      },
       "event_id": "8485a9a203e182b3"
-    },
-    {
-      "id": "1fd3e9e09515d2a0",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "category": "product",
-      "region": "",
-      "published_at": "2026-12-23T23:55:15+00:00",
-      "sources": [
-        {
-          "source": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-          "kind": "news"
-        }
-      ],
-      "morning": null,
-      "event_id": "1fd3e9e09515d2a0"
     }
   ],
   "signals": [],
-  "agent_themes": [
-    {
-      "title": "跨应用执行与授权",
-      "question": "对照哪些步骤能完成、哪些步骤仍需用户授权，以及应用接口在其中的作用。",
-      "links": [
-        {
-          "title": "Datasette Edit (Datasette Advent Day 23)",
-          "source": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
-        }
-      ]
-    }
-  ],
+  "agent_themes": [],
   "watchlists": [
     {
       "id": "vendors",
@@ -226,15 +210,7 @@
         {
           "name": "Meta Muse",
           "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-          "stories": [
-            {
-              "title": "产品拆解：Meta Muse的 8 个核心交互流程",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51d1VEN1JwaVZjZlBaRmhKbEVlOU9wQ3VMV2dqTV9veDkyeU41T05ONTNzak1xeHpXYjRBdUtTSzJYV2FUTTM0NEdfVGplREdUVzNPdmdpcFllTkE?oc=5",
-              "source": "人人都是产品经理",
-              "published_at": "2026-12-23T16:41:43+00:00",
-              "type": "产品与公司动态"
-            }
-          ]
+          "stories": []
         },
         {
           "name": "字节 · 豆包小豆",
