@@ -7,11 +7,71 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "title": "OpenAI · 0.181.0-alpha.33",
+      "content_text": "Release 0.181.0-alpha.33",
+      "date_published": "2026-12-28T07:01:10+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.33"
+        ]
+      }
+    },
+    {
+      "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "title": "OpenAI · 0.181.0-alpha.32",
+      "content_text": "Release 0.181.0-alpha.32",
+      "date_published": "2026-12-27T20:29:53+00:00",
+      "authors": [
+        {
+          "name": "OpenAI"
+        }
+      ],
+      "tags": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "T1",
+        "github"
+      ],
+      "_radar": {
+        "company": "OpenAI",
+        "source_name": "openai/codex releases",
+        "source_tier": 1,
+        "platform": "github",
+        "impact_score": 1,
+        "confidence": 0.98,
+        "evidence": [
+          "Release 0.181.0-alpha.32"
+        ]
+      }
+    },
+    {
       "id": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
-      "title": "OpenAI · rust-v0.181.0-alpha.31",
+      "title": "OpenAI · 0.181.0-alpha.31",
       "content_text": "Release 0.181.0-alpha.31",
-      "date_published": "2026-12-27T16:13:47+00:00",
+      "date_published": "2026-12-27T18:48:35+00:00",
       "authors": [
         {
           "name": "OpenAI"
@@ -5943,66 +6003,6 @@
         "confidence": 0.98,
         "evidence": [
           "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugi"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
-      "title": "OpenAI · rust-v0.175.0-alpha.6",
-      "content_text": "Release 0.175.0-alpha.6",
-      "date_published": "2026-12-02T11:26:49+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.175.0-alpha.6"
-        ]
-      }
-    },
-    {
-      "id": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
-      "title": "OpenAI · rust-v0.175.0-alpha.5",
-      "content_text": "Release 0.175.0-alpha.5",
-      "date_published": "2026-12-02T10:41:57+00:00",
-      "authors": [
-        {
-          "name": "OpenAI"
-        }
-      ],
-      "tags": [
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "T1",
-        "github"
-      ],
-      "_radar": {
-        "company": "OpenAI",
-        "source_name": "openai/codex releases",
-        "source_tier": 1,
-        "platform": "github",
-        "impact_score": 1,
-        "confidence": 0.98,
-        "evidence": [
-          "Release 0.175.0-alpha.5"
         ]
       }
     }
