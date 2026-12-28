@@ -1,8 +1,8 @@
 {
-  "start": "2026-12-14",
-  "end": "2026-12-27",
+  "start": "2026-12-15",
+  "end": "2026-12-28",
   "totals": {
-    "journal": 6,
+    "journal": 5,
     "preprint": 1
   },
   "themes": [
@@ -25,18 +25,13 @@
     },
     {
       "label": "临床工作流与决策支持",
-      "journal": 2,
+      "journal": 1,
       "preprint": 0,
       "examples": [
         {
           "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218590/"
-        },
-        {
-          "title": "Clinician-Reported Major Errors during Deployment of an Ambient AI Scribe in Norwegian Outpatient Care: A Case Study.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43184028/"
         }
       ]
     },
@@ -71,13 +66,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 141,
-      "retrieved": 81,
+      "matched": 116,
+      "retrieved": 77,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 391,
+      "matched": 355,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
