@@ -6,7 +6,19 @@
     <description>Source-linked signals from frontier AI companies and products.</description>
     <language>zh-cn</language>
     <atom:link href="https://jj1292.github.io/AI-Intelligence-Radar/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 07:01:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:03:38 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI · 0.181.0-alpha.34</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34</guid>
+      <pubDate>Mon, 28 Dec 2026 18:03:38 +0000</pubDate>
+      <description>Release 0.181.0-alpha.34</description>
+      <category>codex</category>
+      <category>coding-agents</category>
+      <category>developer-tools</category>
+      <category>T1</category>
+      <category>github</category>
+    </item>
     <item>
       <title>OpenAI · 0.181.0-alpha.33</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33</link>
@@ -2390,18 +2402,6 @@
       <pubDate>Thu, 03 Dec 2026 01:23:03 +0000</pubDate>
       <description>What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 New Contributors @sanvisasanapuri made their first contribution in #30415 Full Changelog : v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a</description>
       <category>gemini</category>
-      <category>coding-agents</category>
-      <category>developer-tools</category>
-      <category>T1</category>
-      <category>github</category>
-    </item>
-    <item>
-      <title>Anthropic · v2.1.335</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.335</link>
-      <guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.335</guid>
-      <pubDate>Thu, 03 Dec 2026 00:17:36 +0000</pubDate>
-      <description>What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in fullscreen outside VS Code, in a git repository and a window 11</description>
-      <category>claude-code</category>
       <category>coding-agents</category>
       <category>developer-tools</category>
       <category>T1</category>
