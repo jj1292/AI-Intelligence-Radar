@@ -1,25 +1,25 @@
 {
-  "start": "2026-12-15",
-  "end": "2026-12-28",
+  "start": "2026-12-16",
+  "end": "2026-12-29",
   "totals": {
-    "journal": 5,
+    "journal": 4,
     "preprint": 1
   },
   "themes": [
     {
       "label": "影像与辅助诊断",
-      "journal": 3,
+      "journal": 2,
       "preprint": 0,
       "examples": [
-        {
-          "title": "Clinically-grounded agentic AI for lung cancer care.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43193554/"
-        },
         {
           "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43231125/"
+        },
+        {
+          "title": "Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease.",
+          "kind": "journal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43221958/"
         }
       ]
     },
@@ -66,13 +66,13 @@
   ],
   "coverage": {
     "journal": {
-      "matched": 116,
-      "retrieved": 77,
+      "matched": 103,
+      "retrieved": 74,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 355,
+      "matched": 346,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
