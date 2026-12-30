@@ -40,9 +40,13 @@ def _local_name(tag: str) -> str:
 
 
 def _child_text(element: ET.Element, *names: str) -> str:
-    for child in element:
-        if _local_name(child.tag) in names and child.text:
-            return child.text.strip()
+    # names 按优先级排列（如 published 优先于 updated、content 优先于
+    # summary），不能按文档顺序取第一个命中的子元素：Atom/RSS 中字段
+    # 顺序不固定，否则会把更新时间当发布时间、把摘要当正文。
+    for name in names:
+        for child in element:
+            if _local_name(child.tag) == name and child.text and child.text.strip():
+                return child.text.strip()
     return ""
 
 

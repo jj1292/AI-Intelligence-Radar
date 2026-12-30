@@ -85,6 +85,45 @@ class PublicFeedsTests(unittest.TestCase):
 
         self.assertEqual(signals[0]["title"], "Example updates · New agent release")
 
+    def test_field_priority_ignores_document_order(self):
+        # updated/summary 出现在 published/content 之前时，仍应优先取
+        # published 作为发布时间、content 作为正文，而不是按文档顺序取。
+        xml = """<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry>
+    <title>Agent update</title>
+    <updated>2026-07-29T02:00:00Z</updated>
+    <published>2026-07-28T02:00:00Z</published>
+    <link rel="alternate" href="https://example.com/agent"/>
+    <summary>Short summary.</summary>
+    <content>Full content of the update.</content>
+  </entry>
+</feed>
+"""
+        signals = parse_public_feed(xml, make_source())
+
+        self.assertEqual(len(signals), 1)
+        self.assertEqual(signals[0]["published_at"], "2026-07-28T02:00:00Z")
+        self.assertIn("Full content", signals[0]["summary"])
+
+    def test_rss_pubdate_priority_ignores_document_order(self):
+        xml = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <item>
+      <title>New agent release</title>
+      <link>https://example.com/releases/agent</link>
+      <date>2026-07-29T02:00:00Z</date>
+      <pubDate>Tue, 28 Jul 2026 02:00:00 GMT</pubDate>
+      <description>Release notes.</description>
+    </item>
+  </channel>
+</rss>
+"""
+        signals = parse_public_feed(xml, make_source())
+
+        self.assertEqual(signals[0]["published_at"], "2026-07-28T02:00:00+00:00")
+
     def test_rejects_non_rss_source(self):
         with self.assertRaisesRegex(ValueError, "not a public RSS/Atom source"):
             collect_public_feed(
