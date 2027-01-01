@@ -1,8 +1,8 @@
 {
-  "start": "2026-12-18",
-  "end": "2026-12-31",
+  "start": "2026-12-19",
+  "end": "2027-01-01",
   "totals": {
-    "journal": 4,
+    "journal": 3,
     "preprint": 1
   },
   "themes": [
@@ -20,18 +20,6 @@
           "title": "Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease.",
           "kind": "journal",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43221958/"
-        }
-      ]
-    },
-    {
-      "label": "临床工作流与决策支持",
-      "journal": 1,
-      "preprint": 0,
-      "examples": [
-        {
-          "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
-          "kind": "journal",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43218590/"
         }
       ]
     },
@@ -67,12 +55,12 @@
   "coverage": {
     "journal": {
       "matched": 68,
-      "retrieved": 59,
+      "retrieved": 53,
       "sources_ok": 8,
       "sources_total": 8
     },
     "preprint": {
-      "matched": 380,
+      "matched": 358,
       "retrieved": 60,
       "sources_ok": 2,
       "sources_total": 2
